@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookip — Health Connect &amp; Apple HealthKit Policy</title>
+  <link rel="stylesheet" href="../../assets/policy.css" />
+  <script src="../../assets/policy.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <span class="brand-badge">L</span>
+        <span>Lookip — Health Data Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en">English</button>
+        <button type="button" data-lang-btn="tr">Türkçe</button>
+      </div>
+    </div>
+
+    <div class="nav-pills" style="margin-bottom: 18px;">
+      <a href="../../">Hub</a>
+      <a href="../">General</a>
+      <a class="active" href="./">Health Connect / HealthKit</a>
+      <a href="../android/">Android</a>
+      <a href="../ios/">iOS</a>
+      <a href="../modules/">Modules</a>
+    </div>
+
+    <article class="card" data-lang-block="en">
+      <h1>Health Connect &amp; Apple HealthKit Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 16, 2026 &nbsp;|&nbsp; <strong>Applies To:</strong> Sleep &amp; Health (`sleep_health`) and Women's Health (`womens_health`)</p>
+
+      <p>Lookip requests access to health records strictly on an <strong>opt-in, progressive per-module basis</strong>. You are never asked for health permissions at app launch unless you enable and open a module that uses them.</p>
+
+      <h2>1. Data Types Requested &amp; Purpose</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Module</th>
+            <th>Android (Health Connect)</th>
+            <th>iOS (Apple HealthKit)</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sleep &amp; Health</strong></td>
+            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>)</td>
+            <td><code>HKCategoryType.sleepAnalysis</code></td>
+            <td>Display sleep duration, light/deep/REM stage architecture, and sleep debt locally.</td>
+          </tr>
+          <tr>
+            <td><strong>Women's Health</strong></td>
+            <td><code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_SKIN_TEMPERATURE</code></td>
+            <td><code>HKQuantityType.basalBodyTemperature</code></td>
+            <td>Assist cycle phase and ovulation insights alongside user-entered logs.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Strict On-Device Processing &amp; Limited Use</h2>
+      <ul>
+        <li>Health data retrieved from Health Connect or HealthKit is stored and processed <strong>exclusively on your device</strong>.</li>
+        <li>We <strong>never</strong> upload health records to external servers, <strong>never</strong> sell or share them with third parties, and <strong>never</strong> use them for advertising, marketing, or credit/insurance profiling.</li>
+        <li>Lookip uses incremental delta sync (<code>getChangesToken</code> / <code>getChanges</code> on Android) solely to keep your local summary accurate without draining battery.</li>
+      </ul>
+
+      <h2>3. Manual Fallback &amp; Revoking Access</h2>
+      <p>If Health Connect is unavailable or you decline/revoke permissions in Android/iOS Settings, Lookip continues to work smoothly using manual entry (e.g., Bedtime/Wake-up logging and manual basal temperature or symptom input).</p>
+
+      <h2>4. Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
+    </article>
+
+    <article class="card" data-lang-block="tr">
+      <h1>Health Connect ve Apple HealthKit Gizlilik Politikası</h1>
+      <p class="meta"><strong>Yürürlük Tarihi:</strong> 16 Aralık 2026 &nbsp;|&nbsp; <strong>Kapsam:</strong> Uyku &amp; Sağlık (<code>sleep_health</code>) ve Kadın Sağlığı (<code>womens_health</code>)</p>
+
+      <p>Lookip, sağlık verilerine erişimi yalnızca <strong>isteğe bağlı ve modül bazlı (kademeli)</strong> olarak ister. Uygulamayı ilk açtığınızda sağlık izni talep edilmez; yalnızca ilgili modülü açıp bağlamak istediğinizde o modülün ihtiyacı olan izin sorulur.</p>
+
+      <h2>1. İstenen Veri Tipleri ve Kullanım Amacı</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Modül</th>
+            <th>Android (Health Connect)</th>
+            <th>iOS (Apple HealthKit)</th>
+            <th>Amaç</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Uyku &amp; Sağlık</strong></td>
+            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>)</td>
+            <td><code>HKCategoryType.sleepAnalysis</code></td>
+            <td>Uyku süresi, hafif/derin/REM evreleri ve uyku borcu özetini cihazda göstermek.</td>
+          </tr>
+          <tr>
+            <td><strong>Kadın Sağlığı</strong></td>
+            <td><code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_SKIN_TEMPERATURE</code></td>
+            <td><code>HKQuantityType.basalBodyTemperature</code></td>
+            <td>Kullanıcı kayıtlarıyla birlikte döngü ve ovülasyon içgörülerini güçlendirmek.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Sadece Cihaz İçi İşleme ve Sınırlı Kullanım</h2>
+      <ul>
+        <li>Health Connect veya HealthKit üzerinden okunan tüm veriler <strong>yalnızca cihazınızda</strong> işlenir ve yerel olarak önbelleklenir.</li>
+        <li>Sağlık verileri <strong>asla</strong> harici sunuculara gönderilmez, üçüncü taraflarla paylaşılmaz/satılmaz ve reklam/profilleme amacıyla kullanılmaz.</li>
+        <li>Android'de artımlı senkronizasyon (<code>getChangesToken</code> / <code>getChanges</code>) yalnızca yerel özetlerin güncel kalması için kullanılır.</li>
+      </ul>
+
+      <h2>3. Manuel Kullanım ve İzni Geri Çekme</h2>
+      <p>Cihazınızda Health Connect yoksa veya izinleri sistem ayarlarından reddeder/geri çekerseniz, Lookip manuel girişlerle (ör. Yattım/Uyandım ve manuel ısı/belirti girişi) kesintisiz çalışmaya devam eder.</p>
+
+      <h2>4. İletişim</h2>
+      <p><strong>E-posta:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
+    </article>
+  </div>
+</body>
+</html>

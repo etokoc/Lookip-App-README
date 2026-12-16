@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookip — Android (Google Play) Privacy Policy</title>
+  <link rel="stylesheet" href="../../assets/policy.css" />
+  <script src="../../assets/policy.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <span class="brand-badge">L</span>
+        <span>Lookip — Android Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en">English</button>
+        <button type="button" data-lang-btn="tr">Türkçe</button>
+      </div>
+    </div>
+
+    <div class="nav-pills" style="margin-bottom: 18px;">
+      <a href="../../">Hub</a>
+      <a href="../">General</a>
+      <a href="../health-connect/">Health Connect / HealthKit</a>
+      <a class="active" href="./">Android</a>
+      <a href="../ios/">iOS</a>
+      <a href="../modules/">Modules</a>
+    </div>
+
+    <article class="card" data-lang-block="en">
+      <h1>Android (Google Play) Privacy Policy</h1>
+      <p class="meta"><strong>Package ID:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Publisher:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 16, 2026</p>
+
+      <h2>1. Data Safety Summary (Google Play)</h2>
+      <ul>
+        <li><strong>Data Collected to External Servers:</strong> None. Lookip operates strictly offline-first with zero backend telemetry, analytics, or ad networks.</li>
+        <li><strong>Data Shared with Third Parties:</strong> None.</li>
+        <li><strong>On-Device Storage:</strong> Local Room database, Jetpack DataStore preferences, and cryptographic keys protected via Android Keystore + Google Tink AEAD (AES-256-GCM).</li>
+        <li><strong>Cloud Auto-Backup Disabled:</strong> <code>android:allowBackup="false"</code> plus strict <code>data_extraction_rules.xml</code> and <code>backup_rules.xml</code> exclusions prevent unencrypted device transfers or cloud backups of sensitive data.</li>
+      </ul>
+
+      <h2>2. Android Permissions &amp; Rationale</h2>
+      <ul>
+        <li><code>POST_NOTIFICATIONS</code> &amp; <code>SCHEDULE_EXACT_ALARM</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code>: Delivering critical medication reminders, pet care alerts, and rent/warranty notifications reliably even after device reboot.</li>
+        <li><code>USE_BIOMETRIC</code>: Protecting private modules (Women's Health, Rent &amp; Dues, Security Settings) with Android <code>BiometricPrompt</code> + <code>CryptoObject</code>.</li>
+        <li><code>READ_SLEEP</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_SKIN_TEMPERATURE</code> (Health Connect): Optional per-module permissions explained in our <a href="../health-connect/?lang=en">Health Connect Policy</a>.</li>
+      </ul>
+
+      <h2>3. Screen Capture &amp; File Sharing Safeguards</h2>
+      <ul>
+        <li>Sensitive modules enable <code>WindowManager.LayoutParams.FLAG_SECURE</code> to block screenshots, screen recording, and accessibility scraping.</li>
+        <li>Exported PDFs or attached local documents use a private <code>FileProvider</code> (<code>android:exported="false"</code>) with temporary read-only URI grants when you choose to share a report.</li>
+      </ul>
+
+      <h2>4. Contact</h2>
+      <p><strong>Android Publisher:</strong> Pandafy — Ömer Seyfettin YAVUZYİĞİT<br />
+      <strong>Email:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
+    </article>
+
+    <article class="card" data-lang-block="tr">
+      <h1>Android (Google Play) Gizlilik Politikası</h1>
+      <p class="meta"><strong>Paket Kimliği:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Yayıncı:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 16 Aralık 2026</p>
+
+      <h2>1. Google Play Veri Güvenliği Özeti</h2>
+      <ul>
+        <li><strong>Harici Sunuculara Toplanan Veri:</strong> Yok. Lookip tamamen çevrimdışı öncelikli çalışır; arka planda telemetri, analitik veya reklam SDK'sı barındırmaz.</li>
+        <li><strong>Üçüncü Taraflarla Paylaşılan Veri:</strong> Yok.</li>
+        <li><strong>Cihaz İçi Depolama:</strong> Yerel Room veritabanı, Jetpack DataStore tercihleri ve Android Keystore + Google Tink AEAD (AES-256-GCM) ile korunan anahtarlar.</li>
+        <li><strong>Otomatik Bulut Yedeği Kapalı:</strong> <code>android:allowBackup="false"</code> ve <code>data_extraction_rules.xml</code> / <code>backup_rules.xml</code> kuralları ile hassas verilerin otomatik buluta kopyalanması engellenir.</li>
+      </ul>
+
+      <h2>2. Android İzinleri ve Gerekçeleri</h2>
+      <ul>
+        <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> ve <code>RECEIVE_BOOT_COMPLETED</code>: Kritik ilaç dozları, evcil hayvan bakım görevleri ve kira/garanti hatırlatmalarının cihaz yeniden başlasa dahi tam vaktinde iletilmesi.</li>
+        <li><code>USE_BIOMETRIC</code>: Kadın Sağlığı, Kira &amp; Aidat ve Güvenlik Ayarları modüllerinin Android <code>BiometricPrompt</code> + <code>CryptoObject</code> ile kilitlenmesi.</li>
+        <li><code>READ_SLEEP</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_SKIN_TEMPERATURE</code> (Health Connect): Ayrıntıları <a href="../health-connect/?lang=tr">Health Connect Politikası</a> sayfasında yer alan isteğe bağlı modül izinleri.</li>
+      </ul>
+
+      <h2>3. Ekran Görüntüsü ve Dosya Paylaşımı Güvenliği</h2>
+      <ul>
+        <li>Hassas modüllerde ekran görüntüsü ve ekran kaydını engellemek için <code>FLAG_SECURE</code> uygulanır.</li>
+        <li>Doktor/veteriner PDF çıktıları veya ekli belgeler yalnızca sizin paylaşım başlatmanız halinde özel <code>FileProvider</code> (<code>android:exported="false"</code>) üzerinden geçici okuma izniyle paylaşılır.</li>
+      </ul>
+
+      <h2>4. İletişim</h2>
+      <p><strong>Android Yayıncı:</strong> Pandafy — Ömer Seyfettin YAVUZYİĞİT<br />
+      <strong>E-posta:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
+    </article>
+  </div>
+</body>
+</html>

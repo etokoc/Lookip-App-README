@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookip — Gizlilik Politikası (Türkçe)</title>
+  <link rel="stylesheet" href="../../assets/policy.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="../../">
+        <span class="brand-badge">L</span>
+        <span>Lookip — Gizlilik Politikası (TR)</span>
+      </a>
+      <div class="lang-switch">
+        <a href="../en/">English</a>
+        <a class="active" href="./">Türkçe</a>
+      </div>
+    </div>
+
+    <div class="nav-pills" style="margin-bottom: 18px;">
+      <a href="../../">Merkez</a>
+      <a class="active" href="./">Genel (TR)</a>
+      <a href="../health-connect/?lang=tr">Health Connect / HealthKit</a>
+      <a href="../android/?lang=tr">Android</a>
+      <a href="../ios/?lang=tr">iOS</a>
+      <a href="../modules/?lang=tr">Modüller</a>
+    </div>
+
+    <article class="card">
+      <h1>Gizlilik Politikası — Lookip</h1>
+      <p class="meta"><strong>Yürürlük Tarihi:</strong> 16 Aralık 2026 &nbsp;|&nbsp; <strong>Sürüm:</strong> 1.0 &nbsp;|&nbsp; <strong>Dil:</strong> Türkçe</p>
+
+      <p><strong>Lookip</strong> ("Look + Keep"), İlaçlar, Kadın Sağlığı, Evcil Hayvan Bakımı, Uyku &amp; Sağlık, Kira &amp; Aidat ile Abonelik &amp; Garanti modüllerini gizlilik odaklı tek bir çatı altında birleştiren çevrimdışı öncelikli (Offline-First) bir kişisel yaşam takip uygulamasıdır.</p>
+
+      <h2>1. Sıfır Sunucu ve Yerel Depolama İlkesi</h2>
+      <ul>
+        <li><strong>Yalnızca Cihaz İçi Saklama:</strong> Girdiğiniz tüm kayıtlar, planlar, notlar ve eklediğiniz dekont/belge dosyaları yalnızca kendi cihazınızda saklanır.</li>
+        <li><strong>Reklam, Analitik veya Veri Paylaşımı Yok:</strong> Lookip içinde üçüncü taraf reklam SDK'ları, kullanıcı takip sistemleri veya uzaktan telemetri bulunmaz. Kişisel verileriniz asla satılmaz, kiralanmaz veya üçüncü taraflara aktarılmaz.</li>
+        <li><strong>Zorunlu Üyelik Yok:</strong> Uygulamayı kullanmak için hesap açmanız veya e-posta paylaşmanız gerekmez.</li>
+      </ul>
+
+      <h2>2. Güvenlik ve Şifreli Yedekleme</h2>
+      <ul>
+        <li><strong>Modern Kriptografi:</strong> Hassas tercihler ve şifreleme anahtarları donanım destekli Android Keystore + Google Tink AEAD (Android) ve Apple Keychain / Secure Enclave (iOS) ile korunur.</li>
+        <li><strong>Otomatik Bulut Yedeği Kapalıdır:</strong> Hassas sağlık ve finans veritabanlarının otomatik sistem bulut yedeğine aktarılması devre dışıdır (Android'de <code>allowBackup="false"</code>).</li>
+        <li><strong>Kullanıcı Kontrollü <code>.backup</code> Dışa Aktarımı:</strong> Dilediğiniz zaman şifreli bir <code>lookip_v1.backup</code> dosyası oluşturabilir ve geri yükleyebilirsiniz.</li>
+        <li><strong>Ekran ve Kilit Koruması:</strong> Mahrem ekranlarda (Kadın Sağlığı, Kira &amp; Aidat, Güvenlik Ayarları) ekran görüntüsü alma/kaydetme engellenir (<code>FLAG_SECURE</code>) ve isteğe bağlı biyometrik/PIN kilidi desteklenir.</li>
+      </ul>
+
+      <h2>3. İsteğe Bağlı Sağlık Verisi Entegrasyonları</h2>
+      <p>Açık ve modül bazlı izninizle Lookip, yalnızca cihazınızda uyku ve döngü içgörüleri göstermek amacıyla <strong>Android Health Connect</strong> veya <strong>Apple HealthKit</strong> üzerinden uyku oturumları ve bazal/cilt sıcaklığı verilerini okuyabilir. Ayrıntılar için <a href="../health-connect/?lang=tr">Health Connect &amp; HealthKit Politikası</a> sayfasını inceleyebilirsiniz.</p>
+
+      <h2>4. İsteğe Bağlı Cihaz İzinleri</h2>
+      <ul>
+        <li><strong>Bildirimler ve Tam Zamanlı Alarmlar:</strong> İlaç saatleri, evcil hayvan bakım görevleri ve kira/garanti hatırlatmaları.</li>
+        <li><strong>Belge / Fotoğraf Seçici:</strong> Yalnızca sizin seçtiğiniz dekont, reçete veya aşı karnesi dosyalarının uygulamanın özel alanına kopyalanması.</li>
+        <li><strong>Biyometrik Doğrulama:</strong> Hassas modüllerin cihazınızda yerel olarak kilitlenmesi.</li>
+      </ul>
+
+      <h2>5. Çocukların Gizliliği</h2>
+      <p>Lookip çevrimdışı çalışan kişisel düzen uygulamasıdır ve merkezi sunucular üzerinden çocuklardan bilerek kişisel veri toplamaz.</p>
+
+      <h2>6. Veri Saklama, Silme ve İletişim</h2>
+      <p>Verilerinizin yaşam döngüsü tamamen size aittir: tek tek kayıt silebilir, modül verilerini temizleyebilir, Ayarlar içinden tüm verileri sıfırlayabilir veya uygulamayı kaldırarak cihazdan tamamen silebilirsiniz.</p>
+      <p><strong>Geliştiriciler:</strong> Ömer Seyfettin YAVUZYİĞİT (Android) &amp; Ertuğrul KOÇ (iOS)<br />
+      <strong>Android Yayıncı:</strong> Pandafy &nbsp;|&nbsp; <strong>iOS Yayıncı:</strong> Ertuğrul KOÇ<br />
+      <strong>E-posta:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
+    </article>
+  </div>
+</body>
+</html>
