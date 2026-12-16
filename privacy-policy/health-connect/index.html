@@ -31,7 +31,7 @@
 
     <article class="card" data-lang-block="en">
       <h1>Health Connect &amp; Apple HealthKit Privacy Policy</h1>
-      <p class="meta"><strong>Effective Date:</strong> December 16, 2026 &nbsp;|&nbsp; <strong>Applies To:</strong> Sleep &amp; Health (`sleep_health`) and Women's Health (`womens_health`)</p>
+      <p class="meta"><strong>Effective Date:</strong> December 17, 2026 &nbsp;|&nbsp; <strong>Applies To:</strong> Sleep &amp; Health (<code>sleep_health</code>), Sports &amp; Workouts (<code>sports</code>), and Women's Health (<code>womens_health</code>)</p>
 
       <p>Lookip requests access to health records strictly on an <strong>opt-in, progressive per-module basis</strong>. You are never asked for health permissions at app launch unless you enable and open a module that uses them.</p>
 
@@ -48,9 +48,15 @@
         <tbody>
           <tr>
             <td><strong>Sleep &amp; Health</strong></td>
-            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>)</td>
-            <td><code>HKCategoryType.sleepAnalysis</code></td>
-            <td>Display sleep duration, light/deep/REM stage architecture, and sleep debt locally.</td>
+            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>), <code>READ_HEART_RATE</code>, <code>READ_HEALTH_DATA_HISTORY</code></td>
+            <td><code>HKCategoryType.sleepAnalysis</code>, <code>HKQuantityType.heartRate</code></td>
+            <td>Display sleep duration, light/deep/REM stage architecture, night heart rate average, and up to 365 days of sleep history locally.</td>
+          </tr>
+          <tr>
+            <td><strong>Sports &amp; Watch Health Monitor</strong></td>
+            <td><code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code> (SpO₂), <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code></td>
+            <td><code>HKWorkoutType</code>, <code>stepCount</code>, <code>heartRate</code>, <code>heartRateVariabilitySDNN</code>, <code>oxygenSaturation</code>, <code>respiratoryRate</code>, <code>vo2Max</code></td>
+            <td>Show smartwatch workouts, daily steps, pace/speed, stress/recovery estimates, SpO₂, VO₂ Max, respiratory rate, and historical wellness logs strictly on-device.</td>
           </tr>
           <tr>
             <td><strong>Women's Health</strong></td>
@@ -61,23 +67,28 @@
         </tbody>
       </table>
 
+      <p><strong>Note on ECG (EKG):</strong> Android Health Connect does not expose raw medical electrocardiogram (ECG/EKG) waveforms. Any ECG recordings taken on your smartwatch remain exclusively inside your watch manufacturer's companion app and are not read by Lookip.</p>
+
       <h2>2. Strict On-Device Processing &amp; Limited Use</h2>
       <ul>
         <li>Health data retrieved from Health Connect or HealthKit is stored and processed <strong>exclusively on your device</strong>.</li>
         <li>We <strong>never</strong> upload health records to external servers, <strong>never</strong> sell or share them with third parties, and <strong>never</strong> use them for advertising, marketing, or credit/insurance profiling.</li>
-        <li>Lookip uses incremental delta sync (<code>getChangesToken</code> / <code>getChanges</code> on Android) solely to keep your local summary accurate without draining battery.</li>
+        <li>Lookip uses incremental delta sync (<code>getChangesToken</code> / <code>getChanges</code>) and battery-aware background sync (every 6 hours only when battery is not low, if you grant background permission) solely to keep your local summary accurate without draining battery.</li>
       </ul>
 
-      <h2>3. Manual Fallback &amp; Revoking Access</h2>
-      <p>If Health Connect is unavailable or you decline/revoke permissions in Android/iOS Settings, Lookip continues to work smoothly using manual entry (e.g., Bedtime/Wake-up logging and manual basal temperature or symptom input).</p>
+      <h2>3. Informational &amp; Non-Medical Disclaimer</h2>
+      <p>Lookip is a personal wellness and daily tracking tool, <strong>not a medical device</strong>. Smartwatch metrics, estimated calories, sleep scores, stress/HRV indicators, and cycle predictions are provided strictly for personal informational purposes and do not replace clinical measurements, medical diagnosis, or treatment. If you feel unwell or notice unusual values, please consult a qualified healthcare professional.</p>
 
-      <h2>4. Contact</h2>
+      <h2>4. Manual Fallback &amp; Revoking Access</h2>
+      <p>If Health Connect is unavailable or you decline/revoke permissions in Android/iOS Settings, Lookip continues to work smoothly using manual entry (e.g., Bedtime/Wake-up logging, manual workouts, and manual temperature or symptom input).</p>
+
+      <h2>5. Contact</h2>
       <p><strong>Email:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
     </article>
 
     <article class="card" data-lang-block="tr">
       <h1>Health Connect ve Apple HealthKit Gizlilik Politikası</h1>
-      <p class="meta"><strong>Yürürlük Tarihi:</strong> 16 Aralık 2026 &nbsp;|&nbsp; <strong>Kapsam:</strong> Uyku &amp; Sağlık (<code>sleep_health</code>) ve Kadın Sağlığı (<code>womens_health</code>)</p>
+      <p class="meta"><strong>Yürürlük Tarihi:</strong> 17 Aralık 2026 &nbsp;|&nbsp; <strong>Kapsam:</strong> Uyku &amp; Sağlık (<code>sleep_health</code>), Spor &amp; Egzersiz (<code>sports</code>) ve Kadın Sağlığı (<code>womens_health</code>)</p>
 
       <p>Lookip, sağlık verilerine erişimi yalnızca <strong>isteğe bağlı ve modül bazlı (kademeli)</strong> olarak ister. Uygulamayı ilk açtığınızda sağlık izni talep edilmez; yalnızca ilgili modülü açıp bağlamak istediğinizde o modülün ihtiyacı olan izin sorulur.</p>
 
@@ -94,9 +105,15 @@
         <tbody>
           <tr>
             <td><strong>Uyku &amp; Sağlık</strong></td>
-            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>)</td>
-            <td><code>HKCategoryType.sleepAnalysis</code></td>
-            <td>Uyku süresi, hafif/derin/REM evreleri ve uyku borcu özetini cihazda göstermek.</td>
+            <td><code>READ_SLEEP</code> (<code>SleepSessionRecord</code>), <code>READ_HEART_RATE</code>, <code>READ_HEALTH_DATA_HISTORY</code></td>
+            <td><code>HKCategoryType.sleepAnalysis</code>, <code>HKQuantityType.heartRate</code></td>
+            <td>Uyku süresi, hafif/derin/REM evreleri, gece nabız ortalaması ve 365 güne kadar uyku geçmişini cihazda göstermek.</td>
+          </tr>
+          <tr>
+            <td><strong>Spor &amp; Saat Sağlık Monitörü</strong></td>
+            <td><code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code> (SpO₂), <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code></td>
+            <td><code>HKWorkoutType</code>, <code>stepCount</code>, <code>heartRate</code>, <code>heartRateVariabilitySDNN</code>, <code>oxygenSaturation</code>, <code>respiratoryRate</code>, <code>vo2Max</code></td>
+            <td>Akıllı saat antrenmanlarını, günlük adımı, hız/tempoyu, stres/toparlanma tahminini, SpO₂, VO₂ Max, solunum hızı ve geçmiş sağlık kayıtlarını cihaz içinde göstermek.</td>
           </tr>
           <tr>
             <td><strong>Kadın Sağlığı</strong></td>
@@ -107,17 +124,22 @@
         </tbody>
       </table>
 
+      <p><strong>EKG (Elektrokardiyogram) Hakkında Not:</strong> Android Health Connect ham tıbbi EKG dalga formlarını üçüncü taraf uygulamalara açmaz. Akıllı saatinizde alınan EKG kayıtları saat üreticisinin kendi uygulamasında kalır ve Lookip tarafından okunmaz.</p>
+
       <h2>2. Sadece Cihaz İçi İşleme ve Sınırlı Kullanım</h2>
       <ul>
         <li>Health Connect veya HealthKit üzerinden okunan tüm veriler <strong>yalnızca cihazınızda</strong> işlenir ve yerel olarak önbelleklenir.</li>
         <li>Sağlık verileri <strong>asla</strong> harici sunuculara gönderilmez, üçüncü taraflarla paylaşılmaz/satılmaz ve reklam/profilleme amacıyla kullanılmaz.</li>
-        <li>Android'de artımlı senkronizasyon (<code>getChangesToken</code> / <code>getChanges</code>) yalnızca yerel özetlerin güncel kalması için kullanılır.</li>
+        <li>Android'de artımlı senkronizasyon (<code>getChangesToken</code> / <code>getChanges</code>) ve pil dostu arka plan eşitlemesi (izin verilirse pil düşük değilken 6 saatte bir) yalnızca yerel özetlerin güncel kalması için kullanılır.</li>
       </ul>
 
-      <h2>3. Manuel Kullanım ve İzni Geri Çekme</h2>
-      <p>Cihazınızda Health Connect yoksa veya izinleri sistem ayarlarından reddeder/geri çekerseniz, Lookip manuel girişlerle (ör. Yattım/Uyandım ve manuel ısı/belirti girişi) kesintisiz çalışmaya devam eder.</p>
+      <h2>3. Tıbbi Olmayan Bilgilendirme Uyarısı</h2>
+      <p>Lookip kişisel takip ve bilgilendirme amaçlıdır; <strong>tıbbi bir cihaz değildir</strong>. Uygulamada gösterilen akıllı saat verileri, tahmini kalori, uyku skoru, stres/HRV ve döngü tahminleri kesin tıbbi ölçüm, tanı veya tedavi yerine geçmez. Kendinizi iyi hissetmiyorsanız veya olağandışı değerler görüyorsanız lütfen bir doktora başvurun.</p>
 
-      <h2>4. İletişim</h2>
+      <h2>4. Manuel Kullanım ve İzni Geri Çekme</h2>
+      <p>Cihazınızda Health Connect yoksa veya izinleri sistem ayarlarından reddeder/geri çekerseniz, Lookip manuel girişlerle (ör. Yattım/Uyandım, manuel antrenman ve manuel ısı/belirti girişi) kesintisiz çalışmaya devam eder.</p>
+
+      <h2>5. İletişim</h2>
       <p><strong>E-posta:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
     </article>
   </div>
