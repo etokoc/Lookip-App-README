@@ -49,7 +49,7 @@
         <li><strong>Vehicles (<code>vehicles</code>):</strong> Stores vehicle profiles, license plate notes, odometer logs, service/inspection/insurance/kasko/MTV reminders locally on-device.</li>
         <li><strong>My Plants (<code>plants</code>):</strong> Stores room-based plant profiles, optional photos, seasonal watering rhythms, and care notes locally.</li>
         <li><strong>Shared Dated Tracking History (<code>tracking_entries</code>):</strong> Stores time-stamped diary, care, and expense history entries linked to active modules exclusively inside the local database.</li>
-        <li><strong>Full Encrypted Backup (<code>lookip_v1.backup</code>):</strong> Exports happen only when triggered by you, packaging all database tables, preferences (excluding device-bound Health Connect cursors on Android), and private attachments (<code>attachments/</code>) into a device-encrypted archive (Tink AES-256-GCM on Android; Keychain <code>ThisDeviceOnly</code> AES-256-GCM on iOS).</li>
+        <li><strong>Full Encrypted Backup (<code>lookip_v2.backup</code> / <code>lookip_v1.backup</code>):</strong> Exports happen only when triggered by you, packaging all database tables, preferences (excluding device-bound Health Connect cursors on Android), and private attachments (<code>attachments/</code>). On Android, portable <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> with a user-chosen passphrase that is never stored or transmitted (legacy Tink <code>v1</code> restore remains supported). On iOS, manual <code>lookip_v1.backup</code> exports use Keychain <code>ThisDeviceOnly</code> AES-256-GCM.</li>
       </ul>
     </article>
 
@@ -73,7 +73,7 @@
         <li><strong>Araçlarım (<code>vehicles</code>):</strong> Araç profilleri, plaka, kilometre, periyodik bakım, TÜVTÜRK muayene, trafik/kasko sigortası ve MTV tarihleri cihaz içinde tutulur.</li>
         <li><strong>Bitkilerim (<code>plants</code>):</strong> Oda bazlı bitki profilleri, isteğe bağlı fotoğraflar, mevsimsel sulama periyotları ve bakım notları cihazda saklanır.</li>
         <li><strong>Ortak Tarihli Takip Geçmişi (<code>tracking_entries</code>):</strong> Aktif modüllere bağlı zaman damgalı günlük, bakım ve gider geçmişi kayıtları yalnızca yerel veritabanında tutulur.</li>
-        <li><strong>Tam Şifreli Yedekleme (<code>lookip_v1.backup</code>):</strong> Dışa aktarma yalnızca sizin tetiklemenizle tüm veritabanı tablolarını, tercihleri (Android'de cihaza bağlı Health Connect imleçleri hariç) ve özel ek dosyalarını (<code>attachments/</code>) şifreli tek arşivde toplar (Android'de Tink AES-256-GCM; iOS'ta Keychain <code>ThisDeviceOnly</code> AES-256-GCM).</li>
+        <li><strong>Tam Şifreli Yedekleme (<code>lookip_v2.backup</code> / <code>lookip_v1.backup</code>):</strong> Dışa aktarma yalnızca sizin tetiklemenizle tüm veritabanı tablolarını, tercihleri (Android'de cihaza bağlı Health Connect imleçleri hariç) ve özel ek dosyalarını (<code>attachments/</code>) şifreli tek arşivde toplar. Android'de taşınabilir <code>lookip_v2.backup</code> arşivleri, asla saklanmayan veya iletilmeyen kullanıcı parolasıyla <strong>Argon2id + AES-256-GCM + Zstd</strong> kullanır (eski Tink <code>v1</code> geri yüklemesi desteklenir). iOS'ta manuel <code>lookip_v1.backup</code> yedekleri Keychain <code>ThisDeviceOnly</code> AES-256-GCM kullanır.</li>
       </ul>
     </article>
   </div>

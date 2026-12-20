@@ -39,7 +39,7 @@
       <h2>1. Data Storage &amp; No Cloud Tracking</h2>
       <ul>
         <li><strong>Local-Only Storage:</strong> All data you enter in Lookip is stored locally on your device. We do not operate user tracking servers or sell, rent, or share personal data with third parties.</li>
-        <li><strong>Encryption &amp; Security:</strong> Sensitive preferences and optional local backups are protected with modern on-device cryptography (Google Tink AES-256-GCM on Android; Keychain <code>ThisDeviceOnly</code> AES-256-GCM on iOS). Automatic cloud backup of sensitive local databases is disabled by default; full lossless exports (including preferences and private attachments) occur only when you manually create an encrypted <code>lookip_v1.backup</code> file.</li>
+        <li><strong>Encryption &amp; Security:</strong> Sensitive preferences and optional local backups are protected with modern on-device cryptography (Google Tink AES-256-GCM on Android; Keychain <code>ThisDeviceOnly</code> AES-256-GCM on iOS). Automatic cloud backup of sensitive local databases is disabled by default; full lossless exports (including preferences and private attachments) occur only when you manually create an encrypted backup file. On Android, portable passphrase-protected <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> (your passphrase is never stored or transmitted), and legacy <code>lookip_v1.backup</code> restore remains supported.</li>
         <li><strong>Sensitive Screen Protection:</strong> Modules containing intimate health or financial information support biometric/PIN locking and screen-capture protection (<code>FLAG_SECURE</code> on Android).</li>
       </ul>
 
@@ -74,7 +74,7 @@
       <h2>1. Veri Saklama ve Sıfır Sunucu Takibi</h2>
       <ul>
         <li><strong>Yalnızca Cihaz İçi Depolama:</strong> Lookip içine girdiğiniz tüm veriler cihazınızda yerel olarak saklanır. Verilerinizi üçüncü taraflarla paylaşmaz, satmaz veya reklam amaçlı işlemeyiz.</li>
-        <li><strong>Şifreleme ve Güvenlik:</strong> Hassas tercihler ve yerel yedekler cihaz içi modern kriptografi ile korunur (Android'de Google Tink AES-256-GCM; iOS'ta Keychain <code>ThisDeviceOnly</code> AES-256-GCM). Hassas yerel veritabanlarının otomatik bulut yedeği kapalıdır; tam kayıpsız dışa aktarma (tercihler ve özel ekler dahil) yalnızca sizin başlattığınız şifreli <code>lookip_v1.backup</code> dosyalarıyla yapılır.</li>
+        <li><strong>Şifreleme ve Güvenlik:</strong> Hassas tercihler ve yerel yedekler cihaz içi modern kriptografi ile korunur (Android'de Google Tink AES-256-GCM; iOS'ta Keychain <code>ThisDeviceOnly</code> AES-256-GCM). Hassas yerel veritabanlarının otomatik bulut yedeği kapalıdır; tam kayıpsız dışa aktarma (tercihler ve özel ekler dahil) yalnızca sizin başlattığınız şifreli yedek dosyalarıyla yapılır. Android'de parola korumalı taşınabilir <code>lookip_v2.backup</code> arşivleri <strong>Argon2id + AES-256-GCM + Zstd</strong> kullanır (parolanız asla saklanmaz veya iletilmez); eski <code>lookip_v1.backup</code> geri yüklemesi de desteklenir.</li>
         <li><strong>Hassas Ekran Koruması:</strong> Mahrem sağlık ve finans modülleri isteğe bağlı biyometrik/PIN kilidi ve ekran görüntüsü koruması (Android'de <code>FLAG_SECURE</code>) ile korunur.</li>
       </ul>
 

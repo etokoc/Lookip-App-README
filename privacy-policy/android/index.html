@@ -53,6 +53,7 @@
       <ul>
         <li>Sensitive modules enable <code>WindowManager.LayoutParams.FLAG_SECURE</code> to block screenshots, screen recording, and accessibility scraping.</li>
         <li>Exported PDFs or attached local documents use a private <code>FileProvider</code> (<code>android:exported="false"</code>) with temporary read-only URI grants when you choose to share a report.</li>
+        <li><strong>Portable Encrypted Backups (<code>lookip_v2.backup</code>):</strong> User-initiated backups are compressed locally with <strong>Zstd</strong> and encrypted using <strong>AES-256-GCM</strong> with a key derived from your chosen passphrase via <strong>Argon2id</strong> (64 MiB memory, 3 iterations, 1 lane, random 16-byte salt, authenticated 36-byte header, 64 MiB decompression limit). Passphrases are never saved or transmitted, and cannot be recovered if lost. Legacy <code>lookip_v1.backup</code> (Keystore + Tink) archives remain restorable.</li>
       </ul>
 
       <h2>4. Contact</h2>
@@ -84,6 +85,7 @@
       <ul>
         <li>Hassas modüllerde ekran görüntüsü ve ekran kaydını engellemek için <code>FLAG_SECURE</code> uygulanır.</li>
         <li>Doktor/veteriner PDF çıktıları veya ekli belgeler yalnızca sizin paylaşım başlatmanız halinde özel <code>FileProvider</code> (<code>android:exported="false"</code>) üzerinden geçici okuma izniyle paylaşılır.</li>
+        <li><strong>Taşınabilir Şifreli Yedekleme (<code>lookip_v2.backup</code>):</strong> Kullanıcının başlattığı yedekler cihazda <strong>Zstd</strong> ile sıkıştırılır ve seçtiğiniz paroladan <strong>Argon2id</strong> (64 MiB bellek, 3 iterasyon, 1 kanal, rastgele 16 bayt tuz, doğrulanmış 36 bayt başlık, 64 MiB açma sınırı) ile türetilen anahtarla <strong>AES-256-GCM</strong> kullanılarak şifrelenir. Parolalar asla kaydedilmez veya iletilmez; unutulursa geri kurtarılamaz. Eski <code>lookip_v1.backup</code> (Keystore + Tink) yedekleri de geri yüklenebilir.</li>
       </ul>
 
       <h2>4. İletişim</h2>

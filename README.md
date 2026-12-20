@@ -28,7 +28,7 @@
 
 - **100% Offline-First & Zero Telemetry:** No user tracking servers, no third-party ad SDKs, no Android `INTERNET` permission, and no mandatory cloud accounts.
 - **On-Device Security:** Android Keystore + Google Tink AEAD (`AES-256-GCM`) on Android (`com.lookip.app`); Apple Keychain (`ThisDeviceOnly`) `AES-256-GCM`, `FileProtectionType.complete`, `PrivacyInfo.xcprivacy`, and LocalAuthentication on iOS.
-- **EXIF-Stripped Private Media & Full Backup:** Sensitive local databases are excluded from automatic cloud transfers (`allowBackup="false"`). Attached photos are re-encoded locally to strip EXIF/location metadata. Users manually export lossless encrypted `lookip_v1.backup` archives (tables, preferences, and private attachments).
+- **EXIF-Stripped Private Media & Full Backup:** Sensitive local databases are excluded from automatic cloud transfers (`allowBackup="false"`). Attached photos are re-encoded locally to strip EXIF/location metadata. Users manually export lossless encrypted backups (tables, preferences, and private attachments): on Android, portable passphrase-protected **`lookip_v2.backup`** archives (**Argon2id + AES-256-GCM + Zstd**, passphrase never stored/transmitted) with legacy `lookip_v1.backup` restore support; on iOS, Keychain-bound `lookip_v1.backup`.
 - **Progressive Read-Only Health Permissions:** Health Connect (Android) and HealthKit (iOS) permissions are never requested at launch—only when a user explicitly enables Sleep & Health, Sports & Workouts, or Women's Health.
 
 ---
