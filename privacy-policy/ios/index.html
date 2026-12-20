@@ -31,46 +31,54 @@
 
     <article class="card" data-lang-block="en">
       <h1>iOS (App Store) Privacy Policy</h1>
-      <p class="meta"><strong>Publisher:</strong> Ertuğrul KOÇ &nbsp;|&nbsp; <strong>Platform:</strong> iOS (Swift / SwiftUI) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 16, 2026</p>
+      <p class="meta"><strong>Publisher:</strong> Ertuğrul KOÇ &nbsp;|&nbsp; <strong>Platform:</strong> iOS (Swift / SwiftUI / SwiftData) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 20, 2026</p>
 
       <h2>1. App Store Privacy Nutrition Label</h2>
       <ul>
         <li><strong>Data Not Collected:</strong> Lookip does not collect or transmit any personal, health, financial, or usage data to developer servers.</li>
-        <li><strong>Data Not Linked to You / Not Used to Track You:</strong> Zero third-party analytics, zero advertising identifiers (IDFA), and no cross-app tracking.</li>
+        <li><strong>Data Not Linked to You / Not Used to Track You:</strong> Zero third-party analytics, zero advertising identifiers (IDFA), and no cross-app tracking (<code>NSPrivacyTracking = false</code>).</li>
+        <li><strong>Required Reason API Manifest:</strong> Declares <code>UserDefaults</code> access solely for app-local preferences (<code>CA92.1</code>) in <code>PrivacyInfo.xcprivacy</code>.</li>
       </ul>
 
-      <h2>2. Apple HealthKit &amp; System Permissions</h2>
+      <h2>2. Apple HealthKit, Private Media &amp; System Permissions</h2>
       <ul>
-        <li><strong>HealthKit (Optional):</strong> Only requested if you opt in inside Sleep &amp; Health or Women's Health. HealthKit data never leaves your device, is never used for advertising or data mining, and is never shared with third parties. See our <a href="../health-connect/?lang=en">HealthKit Policy</a>.</li>
-        <li><strong>Face ID / Touch ID (LocalAuthentication):</strong> Used exclusively on-device to lock sensitive modules such as Women's Health and Rent &amp; Dues.</li>
-        <li><strong>Local Notifications:</strong> Scheduled locally via <code>UNUserNotificationCenter</code> for medication doses, pet schedules, and payment/warranty reminders.</li>
-        <li><strong>Files &amp; Photos Picker:</strong> Selected documents or photos are copied solely into the app's private sandbox container.</li>
+        <li><strong>HealthKit (Optional, Read-Only):</strong> Requested progressively only when you enable Sleep &amp; Health, Sports &amp; Workouts, or Women's Health (<code>toShare: []</code>). Reads sleep, workouts, steps, distance, active energy, heart rate, resting heart rate, HRV, SpO₂, respiratory rate, VO₂ Max, and basal body temperature. HealthKit data never leaves your device, is never used for advertising or data mining, and is never shared with third parties. See our <a href="../health-connect/?lang=en">HealthKit Policy</a>.</li>
+        <li><strong>Face ID / Touch ID (LocalAuthentication):</strong> Used exclusively on-device to lock sensitive modules such as Women's Health, Vitals, Rent &amp; Dues, and Debts &amp; IOUs.</li>
+        <li><strong>Local Notifications:</strong> Scheduled locally via <code>UNUserNotificationCenter</code> for medication doses, pet schedules, PT workout days, and payment/warranty reminders.</li>
+        <li><strong>Private Attachment Vault &amp; Full Encrypted Backup:</strong> Selected photos and PDFs for medications, health journal notes, pet care, warranties, and receipts are re-encoded locally (stripping EXIF/location metadata) and written with <code>FileProtectionType.complete</code> inside the app's private container (<code>Lookip/Attachments/</code>). Manual <code>lookip_v1.backup</code> exports encrypt all SwiftData tables, preferences, and attachments using <code>AES-256-GCM</code> with a device-bound Keychain key (<code>ThisDeviceOnly</code>).</li>
       </ul>
 
-      <h2>3. Contact</h2>
+      <h2>3. Informational &amp; Non-Medical Disclaimer</h2>
+      <p>Lookip is a personal wellness and daily tracking tool, <strong>not a medical device</strong>. Displayed metrics and estimates are strictly informational and do not replace medical advice, diagnosis, or treatment.</p>
+
+      <h2>4. Contact</h2>
       <p><strong>iOS Publisher:</strong> Ertuğrul KOÇ<br />
       <strong>Email:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
     </article>
 
     <article class="card" data-lang-block="tr">
       <h1>iOS (App Store) Gizlilik Politikası</h1>
-      <p class="meta"><strong>Yayıncı:</strong> Ertuğrul KOÇ &nbsp;|&nbsp; <strong>Platform:</strong> iOS (Swift / SwiftUI) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 16 Aralık 2026</p>
+      <p class="meta"><strong>Yayıncı:</strong> Ertuğrul KOÇ &nbsp;|&nbsp; <strong>Platform:</strong> iOS (Swift / SwiftUI / SwiftData) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 20 Aralık 2026</p>
 
       <h2>1. App Store Gizlilik Özeti</h2>
       <ul>
         <li><strong>Veri Toplanmaz:</strong> Lookip geliştirici sunucularına hiçbir kişisel, sağlık, finans veya kullanım verisi aktarmaz.</li>
-        <li><strong>Takip Yoktur:</strong> Üçüncü taraf analitik araçları, reklam kimliği (IDFA) veya uygulamalar arası takip kullanılmaz.</li>
+        <li><strong>Takip Yoktur:</strong> Üçüncü taraf analitik araçları, reklam kimliği (IDFA) veya uygulamalar arası takip kullanılmaz (<code>NSPrivacyTracking = false</code>).</li>
+        <li><strong>Gizlilik Bildirimi Manifesti:</strong> <code>PrivacyInfo.xcprivacy</code> yalnızca uygulama içi tercihler için <code>UserDefaults</code> erişimini (<code>CA92.1</code>) beyan eder.</li>
       </ul>
 
-      <h2>2. Apple HealthKit ve Sistem İzinleri</h2>
+      <h2>2. Apple HealthKit, Özel Medya ve Sistem İzinleri</h2>
       <ul>
-        <li><strong>HealthKit (İsteğe Bağlı):</strong> Yalnızca Uyku &amp; Sağlık veya Kadın Sağlığı modüllerinde izin verirseniz okunur. HealthKit verileri asla cihaz dışına çıkarılmaz, reklam veya veri madenciliği amacıyla kullanılmaz. Ayrıntılar için <a href="../health-connect/?lang=tr">HealthKit Politikası</a> sayfasına bakın.</li>
-        <li><strong>Face ID / Touch ID (LocalAuthentication):</strong> Kadın Sağlığı ve Kira &amp; Aidat gibi hassas modülleri yalnızca cihaz içinde kilitlemek için kullanılır.</li>
-        <li><strong>Yerel Bildirimler:</strong> İlaç saatleri, evcil hayvan bakımı ve ödeme/garanti hatırlatmaları <code>UNUserNotificationCenter</code> ile cihaz içinde planlanır.</li>
-        <li><strong>Dosya ve Fotoğraf Seçici:</strong> Seçtiğiniz belgeler yalnızca uygulamanın izole sandbox alanına kopyalanır.</li>
+        <li><strong>HealthKit (İsteğe Bağlı, Salt Okunur):</strong> Yalnızca Uyku &amp; Sağlık, Spor &amp; Egzersiz veya Kadın Sağlığı modüllerinde izin verirseniz istenir (<code>toShare: []</code>). Uyku, antrenman, adım, mesafe, aktif kalori, nabız, dinlenme nabzı, HRV, SpO₂, solunum hızı, VO₂ Max ve bazal vücut ısısı verilerini okur. HealthKit verileri asla cihaz dışına çıkarılmaz, reklam veya veri madenciliği amacıyla kullanılmaz. Ayrıntılar için <a href="../health-connect/?lang=tr">HealthKit Politikası</a> sayfasına bakın.</li>
+        <li><strong>Face ID / Touch ID (LocalAuthentication):</strong> Kadın Sağlığı, Vital Ölçümler, Kira &amp; Aidat ve Borç &amp; Alacak gibi hassas modülleri yalnızca cihaz içinde kilitlemek için kullanılır.</li>
+        <li><strong>Yerel Bildirimler:</strong> İlaç saatleri, evcil hayvan bakımı, PT antrenman günleri ve ödeme/garanti hatırlatmaları <code>UNUserNotificationCenter</code> ile cihaz içinde planlanır.</li>
+        <li><strong>Özel Ek Dosya Kasası ve Tam Şifreli Yedekleme:</strong> İlaçlar, sağlık günlüğü, evcil hayvan bakımı, garanti belgeleri ve dekontlar için seçtiğiniz fotoğraf/PDF dosyalarının EXIF/konum meta verileri temizlenir ve <code>FileProtectionType.complete</code> korumasıyla özel alanda (<code>Lookip/Attachments/</code>) saklanır. Manuel <code>lookip_v1.backup</code> yedeği tüm SwiftData tablolarını, tercihleri ve ek dosyalarını cihaza bağlı Keychain anahtarıyla (<code>ThisDeviceOnly</code>) <code>AES-256-GCM</code> kullanarak şifreler.</li>
       </ul>
 
-      <h2>3. İletişim</h2>
+      <h2>3. Tıbbi Olmayan Bilgilendirme Uyarısı</h2>
+      <p>Lookip kişisel takip ve bilgilendirme amaçlıdır; <strong>tıbbi bir cihaz değildir</strong>. Gösterilen veriler ve tahminler tıbbi tanı veya tedavi yerine geçmez.</p>
+
+      <h2>4. İletişim</h2>
       <p><strong>iOS Yayıncı:</strong> Ertuğrul KOÇ<br />
       <strong>E-posta:</strong> <a href="mailto:mobilappco@gmail.com">mobilappco@gmail.com</a></p>
     </article>

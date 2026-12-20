@@ -1,29 +1,35 @@
 # Lookip — Look + Keep (Offline-First Modular Life Hub)
 
-> **A calm, privacy-first personal life tracker uniting Medications, Women's Health, Pet Care, Sleep & Health, Rent & Dues, and Subscriptions/Warranties under one roof.**  
-> *Sağlık, evcil hayvan, uyku, kira/aidat ve abonelik/garanti takiplerini tek çatı altında birleştiren, çevrimdışı öncelikli (Offline-First) ve gizlilik odaklı kişisel yaşam merkezi.*
+> **A calm, privacy-first personal life tracker for Android & iOS uniting 12 opt-in modules under one private roof.**  
+> *Android ve iOS için 12 isteğe bağlı modülü tek çatı altında birleştiren, çevrimdışı öncelikli (Offline-First) ve gizlilik odaklı kişisel yaşam merkezi.*
 
 ---
 
-## Core Modules / Ana Modüller
+## Core Modules / Ana Modüller (12)
 
 | Module ID | English | Türkçe | Highlights |
 | :--- | :--- | :--- | :--- |
-| `meds` | **Medications & Supplements** | **İlaç & Takviye Takibi** | Exact-alarm reminders, adherence tracking, box stock alerts, local caregiver PDF reports |
-| `womens_health` | **Women's Health** | **Kadın Sağlığı** | Continuous Cycle → Pregnancy → Postpartum modes, biometric/PIN lock, `FLAG_SECURE`, optional basal/skin temp insights |
-| `pet_care` | **Pet Care** | **Evcil Hayvan Bakımı** | Species templates, food stock countdown, vaccine & vet passport PDF export |
+| `meds` | **Medications & Supplements** | **İlaç & Takviye Takibi** | Exact-alarm reminders, dated schedules & dose history, box stock alerts, EXIF-stripped medicine photos, local PDF reports |
+| `womens_health` | **Women's Health** | **Kadın Sağlığı** | Continuous Cycle → Pregnancy → Postpartum journeys, dated journal & attachments, biometric/PIN lock, `FLAG_SECURE`, optional basal temp insights |
+| `pet_care` | **Pet Care** | **Evcil Hayvan Bakımı** | Species templates, dated feeding plans, food stock countdown, care & weight history, archived pets, private vet media & PDF passport |
 | `sleep_health` | **Sleep & Health** | **Uyku & Sağlık** | Optional read-only Android Health Connect & Apple HealthKit sync + full manual entry fallback |
-| `rent_dues` | **Rent & Dues** | **Kira & Aidat** | Tenant/Landlord modes, IBAN quick-copy, encrypted-storage receipt vault, contract renewal alerts |
-| `subscriptions` | **Subscriptions & Warranties** | **Abonelik & Garanti** | Renewal & document expiration reminders (warranties, insurance, vehicle inspection) |
+| `sports` | **Sports & PT Planner** | **Spor & PT Programı** | 16 sports + 51 illustrated PT exercises, warm-up/working sets, progress charts, Health Connect / HealthKit read-only watch metrics |
+| `vitals` | **Vitals & Logs** | **Vital & Ölçümler** | Family-profile BP, glucose & weight history with `FLAG_SECURE` and local doctor PDF export |
+| `hydration` | **Water & Caffeine** | **Su & Kafein** | Daily hydration target, individual drink/caffeine logs & sleep impact insight |
+| `rent_dues` | **Rent & Dues** | **Kira & Aidat** | Tenant/Landlord modes, IBAN quick-copy, protected receipt vault, contract renewal alerts |
+| `subscriptions` | **Bills, Subscriptions & Warranties** | **Faturalar, Abonelikler & Garanti** | Utility bills, digital subscriptions, warranty expirations & invoice attachments |
+| `debts` | **Debts & IOUs** | **Borç & Alacak** | Personal receivables/payables, partial payments, IBAN reminder sharing, `FLAG_SECURE` |
+| `vehicles` | **Vehicles** | **Araçlarım** | Odometer/service logs, inspection, insurance/kasko & MTV reminders |
+| `plants` | **My Plants** | **Bitkilerim** | Room-based plant profiles, optional photos & seasonal watering schedules |
 
 ---
 
 ## Privacy-First Architecture / Gizlilik Odaklı Mimari
 
-- **100% Offline-First & Zero Telemetry:** No user tracking servers, no third-party ad SDKs, and no mandatory cloud accounts.
-- **On-Device Security:** Android Keystore + Google Tink AEAD (`AES-256-GCM`) on Android (`com.lookip.app`); Apple Keychain / Secure Enclave & LocalAuthentication on iOS.
-- **Disabled OS Auto-Backup:** Sensitive local databases are excluded from automatic cloud transfers (`allowBackup="false"`). Users manually export encrypted `lookip_v1.backup` files when desired.
-- **Progressive Health Permissions:** Health Connect (Android) and HealthKit (iOS) permissions are never requested at launch—only when a user explicitly enables Sleep & Health or Women's Health.
+- **100% Offline-First & Zero Telemetry:** No user tracking servers, no third-party ad SDKs, no Android `INTERNET` permission, and no mandatory cloud accounts.
+- **On-Device Security:** Android Keystore + Google Tink AEAD (`AES-256-GCM`) on Android (`com.lookip.app`); Apple Keychain (`ThisDeviceOnly`) `AES-256-GCM`, `FileProtectionType.complete`, `PrivacyInfo.xcprivacy`, and LocalAuthentication on iOS.
+- **EXIF-Stripped Private Media & Full Backup:** Sensitive local databases are excluded from automatic cloud transfers (`allowBackup="false"`). Attached photos are re-encoded locally to strip EXIF/location metadata. Users manually export lossless encrypted `lookip_v1.backup` archives (tables, preferences, and private attachments).
+- **Progressive Read-Only Health Permissions:** Health Connect (Android) and HealthKit (iOS) permissions are never requested at launch—only when a user explicitly enables Sleep & Health, Sports & Workouts, or Women's Health.
 
 ---
 
