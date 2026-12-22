@@ -31,7 +31,7 @@
 
     <article class="card" data-lang-block="en">
       <h1>Module-Specific Privacy Disclosures</h1>
-      <p class="meta"><strong>Effective Date:</strong> December 20, 2026 &nbsp;|&nbsp; <strong>Applies To:</strong> All 12 Lookip Opt-In Modules &amp; Shared Tracking/Media</p>
+      <p class="meta"><strong>Effective Date:</strong> December 22, 2026 &nbsp;|&nbsp; <strong>Applies To:</strong> All 12 Lookip Opt-In Modules &amp; Shared Tracking/Media</p>
 
       <p>Lookip uses an opt-in modular design: only modules you activate store records locally on your device. Below is how each module handles data:</p>
 
@@ -39,7 +39,7 @@
         <li><strong>Medications &amp; Supplements (<code>meds</code>):</strong> Stores dosage schedules, stock counts, and caregiver adherence logs locally. Optional doctor reports are generated locally as PDFs. Informational only; not medical advice. Android · Medication photos selected from files or captured with the camera are re-encoded as PNG in private app storage. Schedules, actual dose times, notes, profile links and stock changes stay on this device. Archiving keeps records and photos and stops reminders. User-initiated encrypted backups include these records and photos. Sharing a doctor PDF sends its contents to the app you choose.</li>
         <li><strong>Women's Health (<code>womens_health</code>):</strong> Stores cycle, pregnancy, postpartum logs, dated health journal entries, and optional journal attachments with biometric/PIN lock, discrete notification wording, and screen-capture protection (<code>FLAG_SECURE</code> on Android). Never shared or transmitted.</li>
         <li><strong>Pet Care (<code>pet_care</code>):</strong> Stores pet profiles, photos, feeding plans, meal logs, stock changes, vaccinations, weight history and vet attachments locally in private app storage.</li>
-        <li><strong>Sleep &amp; Health (<code>sleep_health</code>):</strong> Works with manual Bedtime/Wake-up logs or optional read-only Health Connect / HealthKit sync strictly on-device.</li>
+        <li><strong>Sleep &amp; Health (<code>sleep_health</code>):</strong> Works with manual Bedtime/Wake-up logs or optional read-only Health Connect / HealthKit sync strictly on-device. <strong>Night sound</strong> (Android, optional) listens only after you press start, examines sound on the device and keeps numbers only unless you switch on short encrypted recordings.</li>
         <li><strong>Sports &amp; PT Planner (<code>sports</code>):</strong> Syncs smartwatch workouts and wellness metrics (steps, HR, resting HR, HRV, SpO₂, respiratory rate, VO₂ Max) via Health Connect / HealthKit or stores manual workouts, weekly PT plans, warm-up/working sets, and progress charts locally.</li>
         <li><strong>Vitals &amp; Logs (<code>vitals</code>):</strong> Stores family-profile blood pressure, glucose, and weight logs locally with screen-capture protection (<code>FLAG_SECURE</code> on Android) and optional doctor PDF export. Informational only.</li>
         <li><strong>Water &amp; Caffeine (<code>hydration</code>):</strong> Stores daily hydration and individual drink/caffeine logs locally on your device.</li>
@@ -49,13 +49,13 @@
         <li><strong>Vehicles (<code>vehicles</code>):</strong> Stores vehicle profiles, license plate notes, odometer logs, service/inspection/insurance/kasko/MTV reminders locally on-device.</li>
         <li><strong>My Plants (<code>plants</code>):</strong> Stores room-based plant profiles, optional photos, seasonal watering rhythms, and care notes locally.</li>
         <li><strong>Shared Dated Tracking History (<code>tracking_entries</code>):</strong> Stores time-stamped diary, care, and expense history entries linked to active modules exclusively inside the local database.</li>
-        <li><strong>Full Encrypted Backup (<code>lookip_v2.backup</code> / <code>lookip_v1.backup</code>):</strong> Exports happen only when triggered by you, packaging all database tables, preferences (excluding device-bound Health Connect cursors on Android), and private attachments (<code>attachments/</code>). On Android, portable <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> with a user-chosen passphrase that is never stored or transmitted (legacy Tink <code>v1</code> restore remains supported). On iOS, manual <code>lookip_v1.backup</code> exports use Keychain <code>ThisDeviceOnly</code> AES-256-GCM.</li>
+        <li><strong>Full Encrypted Backup (<code>lookip_v2.backup</code> / <code>lookip_v1.backup</code>):</strong> Exports happen only when triggered by you, packaging all database tables, preferences (excluding device-bound Health Connect cursors on Android), and private attachments (<code>attachments/</code>). On Android, portable <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> with a user-chosen passphrase that is never transmitted and is kept, Keystore-encrypted, only for the optional weekly automatic backup (legacy Tink <code>v1</code> restore remains supported). On iOS, manual <code>lookip_v1.backup</code> exports use Keychain <code>ThisDeviceOnly</code> AES-256-GCM.</li>
       </ul>
     </article>
 
     <article class="card" data-lang-block="tr">
       <h1>Modül Bazlı Gizlilik Beyanları</h1>
-      <p class="meta"><strong>Yürürlük Tarihi:</strong> 20 Aralık 2026 &nbsp;|&nbsp; <strong>Kapsam:</strong> Tüm 12 Lookip Modülü ve Ortak Takip/Medya</p>
+      <p class="meta"><strong>Yürürlük Tarihi:</strong> 22 Aralık 2026 &nbsp;|&nbsp; <strong>Kapsam:</strong> Tüm 12 Lookip Modülü ve Ortak Takip/Medya</p>
 
       <p>Lookip seçmeli modüler yapıyı kullanır; yalnızca etkinleştirdiğiniz modüller cihazınızda yerel kayıt tutar:</p>
 
@@ -63,7 +63,7 @@
         <li><strong>İlaç &amp; Takviye Takibi (<code>meds</code>):</strong> Doz planları, kutu stokları ve kullanım uyumu kayıtları cihazda saklanır. İsteğe bağlı doktor raporları cihaz içinde PDF olarak üretilir. Yalnızca bilgilendirme amaçlıdır. Android · Galeriden seçilen veya kamerayla çekilen ilaç fotoğrafları PNG olarak uygulamanın özel alanına kaydedilir. Planlar, gerçek doz saatleri, notlar, profil bağlantıları ve stok hareketleri cihazda tutulur. Arşivleme hatırlatıcıları durdurur, kayıtları ve fotoğrafları korur. Başlattığın şifreli yedeklemeye bu kayıtlar ve fotoğraflar dahildir. Doktor PDF’sini paylaştığında içeriği seçtiğin uygulamaya aktarılır.</li>
         <li><strong>Kadın Sağlığı (<code>womens_health</code>):</strong> Döngü, hamilelik, doğum sonrası kayıtları, tarihli sağlık günlüğü ve isteğe bağlı günlük ekleri biyometrik/PIN kilidi, gizli bildirim metni ve ekran görüntüsü koruması (Android'de <code>FLAG_SECURE</code>) ile korunur.</li>
         <li><strong>Evcil Hayvan Bakımı (<code>pet_care</code>):</strong> Evcil hayvan profilleri, fotoğraflar, beslenme planları, öğünler, mama stok hareketleri, aşı kayıtları, kilo geçmişi ve veteriner belgeleri uygulamanın özel alanında tutulur.</li>
-        <li><strong>Uyku &amp; Sağlık (<code>sleep_health</code>):</strong> Manuel uyku girişleriyle veya isteğe bağlı salt okunur Health Connect / HealthKit senkronizasyonuyla yalnızca cihaz içinde çalışır.</li>
+        <li><strong>Uyku &amp; Sağlık (<code>sleep_health</code>):</strong> Manuel uyku girişleriyle veya isteğe bağlı salt okunur Health Connect / HealthKit senkronizasyonuyla yalnızca cihaz içinde çalışır. <strong>Gece sesi</strong> (Android, isteğe bağlı) yalnızca siz başlatınca dinler, sesi cihazda inceler ve kısa şifreli kayıtları açmadığınız sürece yalnızca sayıları saklar.</li>
         <li><strong>Spor &amp; PT Programı (<code>sports</code>):</strong> Akıllı saat antrenmanlarını ve sağlık metriklerini (adım, nabız, dinlenme nabzı, HRV, SpO₂, solunum hızı, VO₂ Max) Health Connect / HealthKit üzerinden okur veya manuel egzersizleri, haftalık PT planlarını, ısınma/çalışma setlerini ve gelişim grafiklerini cihazda tutar.</li>
         <li><strong>Vital &amp; Ölçümler (<code>vitals</code>):</strong> Aile bireyi bazlı tansiyon, kan şekeri ve kilo kayıtlarını ekran görüntüsü korumasıyla (Android'de <code>FLAG_SECURE</code>) cihazda saklar; isteğe bağlı doktor PDF çıktısı üretir. Tıbbi tanı yerine geçmez.</li>
         <li><strong>Su &amp; Kafein (<code>hydration</code>):</strong> Günlük su ve tekil içecek/kafein kayıtlarını yalnızca cihazda saklar.</li>

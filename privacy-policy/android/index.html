@@ -31,7 +31,7 @@
 
     <article class="card" data-lang-block="en">
       <h1>Android (Google Play) Privacy Policy</h1>
-      <p class="meta"><strong>Package ID:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Publisher:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 20, 2026</p>
+      <p class="meta"><strong>Package ID:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Publisher:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 22, 2026</p>
 
       <h2>1. Data Safety Summary (Google Play)</h2>
       <ul>
@@ -46,6 +46,9 @@
         <li><code>POST_NOTIFICATIONS</code> &amp; <code>SCHEDULE_EXACT_ALARM</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code>: Delivering critical medication reminders, pet care alerts, and rent/warranty notifications reliably even after device reboot.</li>
         <li><code>USE_BIOMETRIC</code>: Protecting private modules (Women's Health, Vitals, Rent &amp; Dues, Debts &amp; IOUs, Security Settings) with Android <code>BiometricPrompt</code> + <code>CryptoObject</code>.</li>
         <li><code>READ_SLEEP</code>, <code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code>, <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code> (Health Connect): Optional read-only per-module permissions explained in our <a href="../health-connect/?lang=en">Health Connect Policy</a>. Lookip is informational only and not a medical device.</li>
+        <li><code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>WAKE_LOCK</code>: Night sound only. Asked for when you press start, never before. Sound is examined on the device and overwritten; short encrypted clips are kept only if you switch them on.</li>
+        <li><code>CAMERA</code>: Reading the code on a medicine box in the app’s own screen (no picture is saved) and opening the phone’s camera app for photos you add yourself.</li>
+        <li><code>READ_BLOOD_PRESSURE</code>, <code>READ_BLOOD_GLUCOSE</code>, <code>READ_WEIGHT</code> (Health Connect): Optional, read-only, requested on the measurements screen.</li>
         <li><strong>No <code>INTERNET</code> Permission:</strong> The Android manifest declares zero network access; local image rendering (Coil 3) and frosted glass blur (Haze) operate strictly offline.</li>
       </ul>
 
@@ -53,7 +56,7 @@
       <ul>
         <li>Sensitive modules enable <code>WindowManager.LayoutParams.FLAG_SECURE</code> to block screenshots, screen recording, and accessibility scraping.</li>
         <li>Exported PDFs or attached local documents use a private <code>FileProvider</code> (<code>android:exported="false"</code>) with temporary read-only URI grants when you choose to share a report.</li>
-        <li><strong>Portable Encrypted Backups (<code>lookip_v2.backup</code>):</strong> User-initiated backups are compressed locally with <strong>Zstd</strong> and encrypted using <strong>AES-256-GCM</strong> with a key derived from your chosen passphrase via <strong>Argon2id</strong> (64 MiB memory, 3 iterations, 1 lane, random 16-byte salt, authenticated 36-byte header, 64 MiB decompression limit). Passphrases are never saved or transmitted, and cannot be recovered if lost. Legacy <code>lookip_v1.backup</code> (Keystore + Tink) archives remain restorable.</li>
+        <li><strong>Portable Encrypted Backups (<code>lookip_v2.backup</code>):</strong> User-initiated backups are compressed locally with <strong>Zstd</strong> and encrypted using <strong>AES-256-GCM</strong> with a key derived from your chosen passphrase via <strong>Argon2id</strong> (64 MiB memory, 3 iterations, 1 lane, random 16-byte salt, authenticated 36-byte header, 64 MiB decompression limit). Passphrases are never transmitted and cannot be recovered if lost. They are not stored either, unless you turn on the weekly automatic backup: then yours is kept on this device only, encrypted with the Android Keystore, and deleted when you turn it off. Newer full backups use the streaming <code>lookip_v3.backup</code> container with the same algorithms, and shared or caregiver files (<code>.lookip</code>) use the v2 container. Legacy <code>lookip_v1.backup</code> (Keystore + Tink) archives remain restorable.</li>
       </ul>
 
       <h2>4. Contact</h2>
@@ -63,7 +66,7 @@
 
     <article class="card" data-lang-block="tr">
       <h1>Android (Google Play) Gizlilik Politikası</h1>
-      <p class="meta"><strong>Paket Kimliği:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Yayıncı:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 20 Aralık 2026</p>
+      <p class="meta"><strong>Paket Kimliği:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Yayıncı:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 22 Aralık 2026</p>
 
       <h2>1. Google Play Veri Güvenliği Özeti</h2>
       <ul>
@@ -78,6 +81,9 @@
         <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> ve <code>RECEIVE_BOOT_COMPLETED</code>: Kritik ilaç dozları, evcil hayvan bakım görevleri ve kira/garanti hatırlatmalarının cihaz yeniden başlasa dahi tam vaktinde iletilmesi.</li>
         <li><code>USE_BIOMETRIC</code>: Kadın Sağlığı, Vital Ölçümler, Kira &amp; Aidat, Borç &amp; Alacak ve Güvenlik Ayarları gibi hassas modüllerin Android <code>BiometricPrompt</code> + <code>CryptoObject</code> ile kilitlenmesi.</li>
         <li><code>READ_SLEEP</code>, <code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code>, <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code> (Health Connect): Ayrıntıları <a href="../health-connect/?lang=tr">Health Connect Politikası</a> sayfasında yer alan isteğe bağlı, salt okunur modül izinleri. Lookip yalnızca bilgilendirme amaçlıdır, tıbbi cihaz değildir.</li>
+        <li><code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>WAKE_LOCK</code>: Yalnızca Gece sesi için. Siz başlat düğmesine basınca istenir, öncesinde istenmez. Ses cihazda incelenir ve üzerine yazılır; kısa şifreli kayıtlar yalnızca siz açarsanız saklanır.</li>
+        <li><code>CAMERA</code>: İlaç kutusundaki kodu uygulamanın kendi ekranında okumak (görüntü kaydedilmez) ve sizin eklediğiniz fotoğraflar için telefonun kamera uygulamasını açmak.</li>
+        <li><code>READ_BLOOD_PRESSURE</code>, <code>READ_BLOOD_GLUCOSE</code>, <code>READ_WEIGHT</code> (Health Connect): İsteğe bağlı, salt okunur; ölçümler ekranından istenir.</li>
         <li><strong><code>INTERNET</code> İzni Yoktur:</strong> Android manifestinde ağ izni bulunmaz; yerel görsel gösterimi (Coil 3) ve cam bulanıklık efekti (Haze) tamamen çevrimdışı çalışır.</li>
       </ul>
 
@@ -85,7 +91,7 @@
       <ul>
         <li>Hassas modüllerde ekran görüntüsü ve ekran kaydını engellemek için <code>FLAG_SECURE</code> uygulanır.</li>
         <li>Doktor/veteriner PDF çıktıları veya ekli belgeler yalnızca sizin paylaşım başlatmanız halinde özel <code>FileProvider</code> (<code>android:exported="false"</code>) üzerinden geçici okuma izniyle paylaşılır.</li>
-        <li><strong>Taşınabilir Şifreli Yedekleme (<code>lookip_v2.backup</code>):</strong> Kullanıcının başlattığı yedekler cihazda <strong>Zstd</strong> ile sıkıştırılır ve seçtiğiniz paroladan <strong>Argon2id</strong> (64 MiB bellek, 3 iterasyon, 1 kanal, rastgele 16 bayt tuz, doğrulanmış 36 bayt başlık, 64 MiB açma sınırı) ile türetilen anahtarla <strong>AES-256-GCM</strong> kullanılarak şifrelenir. Parolalar asla kaydedilmez veya iletilmez; unutulursa geri kurtarılamaz. Eski <code>lookip_v1.backup</code> (Keystore + Tink) yedekleri de geri yüklenebilir.</li>
+        <li><strong>Taşınabilir Şifreli Yedekleme (<code>lookip_v2.backup</code>):</strong> Kullanıcının başlattığı yedekler cihazda <strong>Zstd</strong> ile sıkıştırılır ve seçtiğiniz paroladan <strong>Argon2id</strong> (64 MiB bellek, 3 iterasyon, 1 kanal, rastgele 16 bayt tuz, doğrulanmış 36 bayt başlık, 64 MiB açma sınırı) ile türetilen anahtarla <strong>AES-256-GCM</strong> kullanılarak şifrelenir. Parolalar iletilmez ve kaybolursa kurtarılamaz. Saklanmaz da; tek istisna haftalık otomatik yedektir: açarsanız parolanız yalnızca bu cihazda, Android Keystore ile şifreli tutulur ve kapatınca silinir. Yeni tam yedekler aynı algoritmalarla akışlı <code>lookip_v3.backup</code> kabını, ortak dosya ve bakıcı paketi (<code>.lookip</code>) ise v2 kabını kullanır. Eski <code>lookip_v1.backup</code> (Keystore + Tink) yedekleri de geri yüklenebilir.</li>
       </ul>
 
       <h2>4. İletişim</h2>

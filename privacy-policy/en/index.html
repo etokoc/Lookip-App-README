@@ -30,7 +30,7 @@
 
     <article class="card">
       <h1>Privacy Policy — Lookip</h1>
-      <p class="meta"><strong>Effective Date:</strong> December 20, 2026 &nbsp;|&nbsp; <strong>Version:</strong> 1.8 &nbsp;|&nbsp; <strong>Language:</strong> English</p>
+      <p class="meta"><strong>Effective Date:</strong> December 22, 2026 &nbsp;|&nbsp; <strong>Version:</strong> 1.9 &nbsp;|&nbsp; <strong>Language:</strong> English</p>
 
       <p><strong>Lookip</strong> ("Look + Keep") is an offline-first personal life tracker uniting Medications, Women's Health, Pet Care, Sleep &amp; Health, Sports &amp; Workouts, Vitals, Water &amp; Caffeine, Rent &amp; Dues, Bills &amp; Subscriptions, Debts &amp; IOUs, Vehicles, and Plants under a single private roof.</p>
 
@@ -45,7 +45,7 @@
       <ul>
         <li><strong>Modern Cryptography:</strong> Sensitive preferences and cryptographic keys are secured using hardware-backed Android Keystore + Google Tink AEAD (Android) and Apple Keychain / Secure Enclave (iOS).</li>
         <li><strong>Disabled Cloud Auto-Backup:</strong> Automatic OS cloud transfers of sensitive local health and financial databases are disabled (<code>allowBackup="false"</code> on Android).</li>
-        <li><strong>User-Controlled <code>.backup</code> Exports:</strong> You may manually export or restore a lossless encrypted backup file (database tables, preferences excluding device-bound Health Connect cursors, and private attachments) at any time. On Android, portable <code>lookip_v2.backup</code> exports compress your snapshot with <strong>Zstd</strong> and encrypt it using <strong>AES-256-GCM</strong> with a key derived from a passphrase you choose via <strong>Argon2id</strong> (64 MiB memory, 3 iterations, 16-byte random salt, 36-byte authenticated header, 64 MiB decompression guard). Your passphrase is never stored, logged, or transmitted. Restoring legacy device-bound <code>lookip_v1.backup</code> files remains supported.</li>
+        <li><strong>User-Controlled <code>.backup</code> Exports:</strong> You may manually export or restore a lossless encrypted backup file (database tables, preferences excluding device-bound Health Connect cursors, and private attachments) at any time. On Android, portable <code>lookip_v2.backup</code> exports compress your snapshot with <strong>Zstd</strong> and encrypt it using <strong>AES-256-GCM</strong> with a key derived from a passphrase you choose via <strong>Argon2id</strong> (64 MiB memory, 3 iterations, 16-byte random salt, 36-byte authenticated header, 64 MiB decompression guard). Your passphrase is never transmitted or logged, and it is not stored unless you turn on the weekly automatic backup (explained below). Restoring legacy device-bound <code>lookip_v1.backup</code> files remains supported.</li>
         <li><strong>Screen &amp; Lock Protection:</strong> Sensitive screens (Women's Health, Vitals, Rent &amp; Dues, Debts &amp; IOUs, Security Settings) enforce screen-capture blocking (<code>FLAG_SECURE</code> on Android) and optional biometric/PIN authentication.</li>
       </ul>
 
@@ -66,8 +66,19 @@
 
       <h2>5. Children's Privacy</h2>
       <p>Lookip is a personal organization tool intended for general adult use and does not knowingly collect personal data from children online, as the app operates offline without central servers.</p>
+    <h2>6. Permissions and Features New in Version 1.1.0 (Android)</h2>
+    <ul>
+      <li><strong>Microphone (Night sound):</strong> Requested and used only when you press <em>Start listening</em>. Sound is examined on the phone in 2.5-second pieces and overwritten. A notification and Android’s green microphone dot (Android 12 and later) are visible the whole time, and listening stops by itself at the time you choose. The starting setting is <em>Numbers only</em>: no sound is written to the device. If you switch on <em>Short recordings</em>, up to 10 seconds of each sound are stored encrypted and deleted after the period you choose (7 days to begin with). Recordings are never part of backups or shared files. A numeric fingerprint of the sound, which cannot be played back, is kept next to each short recording and deleted with it. When you correct a sound, this fingerprint stays on the phone and is used only to name sounds on later nights; you can delete the fingerprints left by your corrections with one tap. Fingerprints are included only in the encrypted full backup you create yourself. The numbers of each night (times and durations) are part of backups and the shared file, like your other records. If other people are in the room, telling them is your responsibility. This is not a medical test and does not detect sleep apnoea.</li>
+      <li><strong>Camera (box codes and photos):</strong> The app’s own screen reads the code on a medicine box; frames are decoded in memory and never saved. Adding a medicine or pet photo opens the phone’s camera app. Google’s code scanner is no longer used.</li>
+      <li><strong>Medicine list:</strong> Names and strengths are looked up on the device in the list of the Turkish Medicines Agency (TİTCK) that ships with the app. Scanned codes are not sent anywhere.</li>
+      <li><strong>Health Connect:</strong> If you allow it on the measurements screen, blood pressure, blood glucose and weight are read as well. Lookip never writes to Health Connect.</li>
+      <li><strong>App lock:</strong> If you turn it on, the whole app opens only with your fingerprint, face or screen lock. Android checks your biometrics; Lookip never sees them.</li>
+      <li><strong>Shared file, caregiver file and CSV:</strong> You create these files and you share them. The shared file and the caregiver file are encrypted with a passphrase you choose. CSV and PDF files are not encrypted; the app or person you share them with can read them.</li>
+      <li><strong>Copy before updates:</strong> When the app is updated, a copy of the database and settings is kept in the app’s private storage and replaced at the next update.</li>
+      <li><strong>Weekly automatic backup:</strong> If you turn it on, an encrypted backup is written to the folder you choose. To make this possible your passphrase is stored on this phone only, encrypted with the Android Keystore, and deleted when you turn the feature off. If the folder belongs to a cloud app, that app may sync the file.</li>
+    </ul>
 
-      <h2>6. Data Retention, Deletion &amp; Contact</h2>
+    <h2>7. Data Retention, Deletion &amp; Contact</h2>
       <p>You control your data lifecycle completely: delete individual entries, wipe specific modules, reset all app data in Settings, or uninstall Lookip to permanently remove local records.</p>
       <p><strong>Developers:</strong> Ömer Seyfettin YAVUZYİĞİT (Android) &amp; Ertuğrul KOÇ (iOS)<br />
       <strong>Android Publisher:</strong> Pandafy &nbsp;|&nbsp; <strong>iOS Publisher:</strong> Ertuğrul KOÇ<br />
