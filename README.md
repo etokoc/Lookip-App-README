@@ -1,11 +1,11 @@
 # Lookip — Look + Keep (Offline-First Modular Life Hub)
 
-> **A calm, privacy-first personal life tracker for Android & iOS uniting 12 opt-in modules under one private roof.**  
-> *Android ve iOS için 12 isteğe bağlı modülü tek çatı altında birleştiren, çevrimdışı öncelikli (Offline-First) ve gizlilik odaklı kişisel yaşam merkezi.*
+> **A calm, privacy-first personal life tracker for Android & iOS uniting 13 opt-in modules under one private roof.**  
+> *Android ve iOS için 13 isteğe bağlı modülü tek çatı altında birleştiren, çevrimdışı öncelikli (Offline-First) ve gizlilik odaklı kişisel yaşam merkezi.*
 
 ---
 
-## Core Modules / Ana Modüller (12)
+## Core Modules / Ana Modüller (13)
 
 | Module ID | English | Türkçe | Highlights |
 | :--- | :--- | :--- | :--- |
@@ -21,6 +21,7 @@
 | `debts` | **Debts & IOUs** | **Borç & Alacak** | Personal receivables/payables, partial payments, IBAN reminder sharing, `FLAG_SECURE` |
 | `vehicles` | **Vehicles** | **Araçlarım** | Odometer/service logs, inspection, insurance/kasko & MTV reminders |
 | `plants` | **My Plants** | **Bitkilerim** | Room-based plant profiles, optional photos & seasonal watering schedules |
+| `symptoms` | **Symptoms & Mood** | **Semptom & Ruh Hâli** | Personal diary of mood, energy, chosen symptoms, triggers & notes, kept on the device |
 
 ---
 
