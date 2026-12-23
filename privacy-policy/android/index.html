@@ -31,7 +31,7 @@
 
     <article class="card" data-lang-block="en">
       <h1>Android (Google Play) Privacy Policy</h1>
-      <p class="meta"><strong>Package ID:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Publisher:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 22, 2026</p>
+      <p class="meta"><strong>Package ID:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Publisher:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 23, 2026</p>
 
       <h2>1. Data Safety Summary (Google Play)</h2>
       <ul>
@@ -43,13 +43,14 @@
 
       <h2>2. Android Permissions &amp; Rationale</h2>
       <ul>
-        <li><code>POST_NOTIFICATIONS</code> &amp; <code>SCHEDULE_EXACT_ALARM</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code>: Delivering critical medication reminders, pet care alerts, and rent/warranty notifications reliably even after device reboot.</li>
+        <li><code>POST_NOTIFICATIONS</code> &amp; <code>SCHEDULE_EXACT_ALARM</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code>: Delivering critical medication reminders, pet care alerts, and rent/warranty notifications reliably even after device reboot, and ringing the smart alarm you switch on yourself.</li>
         <li><code>USE_BIOMETRIC</code>: Protecting private modules (Women's Health, Vitals, Rent &amp; Dues, Debts &amp; IOUs, Security Settings) with Android <code>BiometricPrompt</code> + <code>CryptoObject</code>.</li>
         <li><code>READ_SLEEP</code>, <code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code>, <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code> (Health Connect): Optional read-only per-module permissions explained in our <a href="../health-connect/?lang=en">Health Connect Policy</a>. Lookip is informational only and not a medical device.</li>
         <li><code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>WAKE_LOCK</code>: Night sound only. Asked for when you press start, never before. Sound is examined on the device and overwritten; short encrypted clips are kept only if you switch them on.</li>
+        <li><strong>Motion sensor (no permission needed):</strong> Read only while Night sound is listening and only if you switched on the smart alarm. Values are processed in memory and never stored.</li>
         <li><code>CAMERA</code>: Reading the code on a medicine box in the app’s own screen (no picture is saved) and opening the phone’s camera app for photos you add yourself.</li>
         <li><code>READ_BLOOD_PRESSURE</code>, <code>READ_BLOOD_GLUCOSE</code>, <code>READ_WEIGHT</code> (Health Connect): Optional, read-only, requested on the measurements screen.</li>
-        <li><strong>No <code>INTERNET</code> Permission:</strong> The Android manifest declares zero network access; local image rendering (Coil 3) and frosted glass blur (Haze) operate strictly offline.</li>
+        <li><strong>No <code>INTERNET</code> Permission:</strong> The Android manifest declares zero network access; local image rendering (Coil 3) and frosted glass blur (Haze) operate strictly offline. Buttons that show official fuel prices or stations nearby open your browser or map app; Lookip itself never goes online.</li>
       </ul>
 
       <h2>3. Screen Capture &amp; File Sharing Safeguards</h2>
@@ -66,7 +67,7 @@
 
     <article class="card" data-lang-block="tr">
       <h1>Android (Google Play) Gizlilik Politikası</h1>
-      <p class="meta"><strong>Paket Kimliği:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Yayıncı:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 22 Aralık 2026</p>
+      <p class="meta"><strong>Paket Kimliği:</strong> <code>com.lookip.app</code> &nbsp;|&nbsp; <strong>Yayıncı:</strong> Pandafy (Ömer Seyfettin YAVUZYİĞİT) &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 23 Aralık 2026</p>
 
       <h2>1. Google Play Veri Güvenliği Özeti</h2>
       <ul>
@@ -78,13 +79,14 @@
 
       <h2>2. Android İzinleri ve Gerekçeleri</h2>
       <ul>
-        <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> ve <code>RECEIVE_BOOT_COMPLETED</code>: Kritik ilaç dozları, evcil hayvan bakım görevleri ve kira/garanti hatırlatmalarının cihaz yeniden başlasa dahi tam vaktinde iletilmesi.</li>
+        <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code> ve <code>RECEIVE_BOOT_COMPLETED</code>: Kritik ilaç dozları, evcil hayvan bakım görevleri ve kira/garanti hatırlatmalarının cihaz yeniden başlasa dahi tam vaktinde iletilmesi; ayrıca sizin açtığınız akıllı alarmın çalması.</li>
         <li><code>USE_BIOMETRIC</code>: Kadın Sağlığı, Vital Ölçümler, Kira &amp; Aidat, Borç &amp; Alacak ve Güvenlik Ayarları gibi hassas modüllerin Android <code>BiometricPrompt</code> + <code>CryptoObject</code> ile kilitlenmesi.</li>
         <li><code>READ_SLEEP</code>, <code>READ_EXERCISE</code>, <code>READ_STEPS</code>, <code>READ_DISTANCE</code>, <code>READ_ACTIVE_CALORIES_BURNED</code>, <code>READ_TOTAL_CALORIES_BURNED</code>, <code>READ_HEART_RATE</code>, <code>READ_RESTING_HEART_RATE</code>, <code>READ_HEART_RATE_VARIABILITY</code>, <code>READ_OXYGEN_SATURATION</code>, <code>READ_RESPIRATORY_RATE</code>, <code>READ_VO2_MAX</code>, <code>READ_BASAL_BODY_TEMPERATURE</code>, <code>READ_HEALTH_DATA_HISTORY</code>, <code>READ_HEALTH_DATA_IN_BACKGROUND</code> (Health Connect): Ayrıntıları <a href="../health-connect/?lang=tr">Health Connect Politikası</a> sayfasında yer alan isteğe bağlı, salt okunur modül izinleri. Lookip yalnızca bilgilendirme amaçlıdır, tıbbi cihaz değildir.</li>
         <li><code>RECORD_AUDIO</code>, <code>FOREGROUND_SERVICE_MICROPHONE</code>, <code>WAKE_LOCK</code>: Yalnızca Gece sesi için. Siz başlat düğmesine basınca istenir, öncesinde istenmez. Ses cihazda incelenir ve üzerine yazılır; kısa şifreli kayıtlar yalnızca siz açarsanız saklanır.</li>
+        <li><strong>Hareket algılayıcısı (izin gerektirmez):</strong> Yalnızca akıllı alarmı açtıysanız ve gece dinlemesi sürerken okunur. Değerler bellekte işlenir, kaydedilmez.</li>
         <li><code>CAMERA</code>: İlaç kutusundaki kodu uygulamanın kendi ekranında okumak (görüntü kaydedilmez) ve sizin eklediğiniz fotoğraflar için telefonun kamera uygulamasını açmak.</li>
         <li><code>READ_BLOOD_PRESSURE</code>, <code>READ_BLOOD_GLUCOSE</code>, <code>READ_WEIGHT</code> (Health Connect): İsteğe bağlı, salt okunur; ölçümler ekranından istenir.</li>
-        <li><strong><code>INTERNET</code> İzni Yoktur:</strong> Android manifestinde ağ izni bulunmaz; yerel görsel gösterimi (Coil 3) ve cam bulanıklık efekti (Haze) tamamen çevrimdışı çalışır.</li>
+        <li><strong><code>INTERNET</code> İzni Yoktur:</strong> Android manifestinde ağ izni bulunmaz; yerel görsel gösterimi (Coil 3) ve cam bulanıklık efekti (Haze) tamamen çevrimdışı çalışır. Resmî yakıt fiyatlarını ve yakındaki istasyonları gösteren düğmeler tarayıcınızı ya da harita uygulamanızı açar; Lookip’in kendisi internete çıkmaz.</li>
       </ul>
 
       <h2>3. Ekran Görüntüsü ve Dosya Paylaşımı Güvenliği</h2>

@@ -32,14 +32,14 @@
 
     <article class="card" data-lang-block="en">
       <h1>Privacy Policy — Lookip</h1>
-      <p class="meta"><strong>Effective Date:</strong> December 22, 2026 &nbsp;|&nbsp; <strong>Publishers:</strong> Pandafy (Android — Ömer Seyfettin YAVUZYİĞİT) &amp; Ertuğrul KOÇ (iOS)</p>
+      <p class="meta"><strong>Effective Date:</strong> December 23, 2026 &nbsp;|&nbsp; <strong>Publishers:</strong> Pandafy (Android — Ömer Seyfettin YAVUZYİĞİT) &amp; Ertuğrul KOÇ (iOS)</p>
 
       <p><strong>Lookip</strong> ("Look + Keep") is an offline-first personal life tracker designed around strict privacy across 13 opt-in modules: Medications, Women's Health, Pet Care, Sleep &amp; Health, Sports &amp; PT Planner, Vitals, Water &amp; Caffeine, Rent &amp; Dues, Bills &amp; Subscriptions, Debts &amp; IOUs, Vehicles, Plants, and Symptoms &amp; Mood.</p>
 
       <h2>1. Data Storage &amp; No Cloud Tracking</h2>
       <ul>
         <li><strong>Local-Only Storage:</strong> All data you enter in Lookip is stored locally on your device. We do not operate user tracking servers or sell, rent, or share personal data with third parties.</li>
-        <li><strong>Encryption &amp; Security:</strong> Sensitive preferences and optional local backups are protected with modern on-device cryptography (Google Tink AES-256-GCM on Android; Keychain <code>ThisDeviceOnly</code> AES-256-GCM on iOS). Automatic cloud backup of sensitive local databases is disabled by default; full lossless exports (including preferences and private attachments) occur only when you manually create an encrypted backup file. On Android, portable passphrase-protected <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> (your passphrase is never transmitted; it is kept, Keystore-encrypted, only if you turn on the weekly automatic backup), and legacy <code>lookip_v1.backup</code> restore remains supported.</li>
+        <li><strong>Encryption &amp; Security:</strong> Sensitive preferences and optional local backups are protected with modern on-device cryptography (Google Tink AES-256-GCM on Android; Keychain <code>ThisDeviceOnly</code> AES-256-GCM on iOS). Automatic cloud backup of sensitive local databases is disabled by default; full lossless exports (including preferences and private attachments) occur only through encrypted backup files that you create yourself or, on Android, schedule with the optional weekly backup. On Android, portable passphrase-protected <code>lookip_v2.backup</code> archives use <strong>Argon2id + AES-256-GCM + Zstd</strong> (your passphrase is never transmitted; it is kept, Keystore-encrypted, only if you turn on the weekly automatic backup), and legacy <code>lookip_v1.backup</code> restore remains supported.</li>
         <li><strong>Sensitive Screen Protection:</strong> Modules containing intimate health or financial information support biometric/PIN locking and screen-capture protection (<code>FLAG_SECURE</code> on Android).</li>
       </ul>
 
@@ -55,6 +55,9 @@
         <li><strong>Health Data (Optional):</strong> Sleep, Sports &amp; Watch Monitor, and Women's Health insights (only when explicitly enabled).</li>
         <li><strong>Notifications &amp; Exact Alarms (Optional):</strong> Timely medication doses, PT workout reminders, pet feedings/vaccines, and rent/warranty reminders.</li>
         <li><strong>Photos / Files (Optional):</strong> Attaching local vet records, medication/plant photos, journal notes, receipts, or warranty documents. Images are EXIF/location-stripped locally and stored only inside the app's private storage.</li>
+        <li><strong>Microphone (Optional, Android):</strong> Night sound only, asked for when you press start. Sound is examined on the device; short encrypted recordings are kept only if you switch them on.</li>
+        <li><strong>Camera (Optional, Android):</strong> Reading the code on a medicine box (no picture is saved) and taking the photos you add yourself.</li>
+        <li><strong>Motion sensor (Android, no permission needed):</strong> Read only while Night sound is listening and only if you switched on the smart alarm; never stored.</li>
         <li><strong>Biometric Authentication (Optional):</strong> Securing private modules on your device.</li>
       </ul>
 
@@ -67,14 +70,14 @@
 
     <article class="card" data-lang-block="tr">
       <h1>Gizlilik Politikası — Lookip</h1>
-      <p class="meta"><strong>Yürürlük Tarihi:</strong> 22 Aralık 2026 &nbsp;|&nbsp; <strong>Yayıncılar:</strong> Pandafy (Android — Ömer Seyfettin YAVUZYİĞİT) &amp; Ertuğrul KOÇ (iOS)</p>
+      <p class="meta"><strong>Yürürlük Tarihi:</strong> 23 Aralık 2026 &nbsp;|&nbsp; <strong>Yayıncılar:</strong> Pandafy (Android — Ömer Seyfettin YAVUZYİĞİT) &amp; Ertuğrul KOÇ (iOS)</p>
 
       <p><strong>Lookip</strong> ("Look + Keep"), gizlilik odaklı ve çevrimdışı öncelikli (Offline-First) bir kişisel yaşam takip uygulamasıdır; 13 isteğe bağlı modül (İlaçlar, Kadın Sağlığı, Evcil Hayvan, Uyku &amp; Sağlık, Spor &amp; PT Programı, Vital Ölçümler, Su &amp; Kafein, Kira &amp; Aidat, Faturalar &amp; Abonelikler, Borç &amp; Alacak, Araçlarım, Bitkilerim ve Semptom &amp; Ruh Hâli) tek çatı altında yalnızca cihazınızda tutulur.</p>
 
       <h2>1. Veri Saklama ve Sıfır Sunucu Takibi</h2>
       <ul>
         <li><strong>Yalnızca Cihaz İçi Depolama:</strong> Lookip içine girdiğiniz tüm veriler cihazınızda yerel olarak saklanır. Verilerinizi üçüncü taraflarla paylaşmaz, satmaz veya reklam amaçlı işlemeyiz.</li>
-        <li><strong>Şifreleme ve Güvenlik:</strong> Hassas tercihler ve yerel yedekler cihaz içi modern kriptografi ile korunur (Android'de Google Tink AES-256-GCM; iOS'ta Keychain <code>ThisDeviceOnly</code> AES-256-GCM). Hassas yerel veritabanlarının otomatik bulut yedeği kapalıdır; tam kayıpsız dışa aktarma (tercihler ve özel ekler dahil) yalnızca sizin başlattığınız şifreli yedek dosyalarıyla yapılır. Android'de parola korumalı taşınabilir <code>lookip_v2.backup</code> arşivleri <strong>Argon2id + AES-256-GCM + Zstd</strong> kullanır (parolanız iletilmez; yalnızca haftalık otomatik yedeği açarsanız Android Keystore ile şifreli saklanır); eski <code>lookip_v1.backup</code> geri yüklemesi de desteklenir.</li>
+        <li><strong>Şifreleme ve Güvenlik:</strong> Hassas tercihler ve yerel yedekler cihaz içi modern kriptografi ile korunur (Android'de Google Tink AES-256-GCM; iOS'ta Keychain <code>ThisDeviceOnly</code> AES-256-GCM). Hassas yerel veritabanlarının otomatik bulut yedeği kapalıdır; tam kayıpsız dışa aktarma (tercihler ve özel ekler dahil) yalnızca sizin başlattığınız ya da Android’de haftalık otomatik yedeği açarak planladığınız şifreli yedek dosyalarıyla yapılır. Android'de parola korumalı taşınabilir <code>lookip_v2.backup</code> arşivleri <strong>Argon2id + AES-256-GCM + Zstd</strong> kullanır (parolanız iletilmez; yalnızca haftalık otomatik yedeği açarsanız Android Keystore ile şifreli saklanır); eski <code>lookip_v1.backup</code> geri yüklemesi de desteklenir.</li>
         <li><strong>Hassas Ekran Koruması:</strong> Mahrem sağlık ve finans modülleri isteğe bağlı biyometrik/PIN kilidi ve ekran görüntüsü koruması (Android'de <code>FLAG_SECURE</code>) ile korunur.</li>
       </ul>
 
@@ -90,6 +93,9 @@
         <li><strong>Sağlık Verileri (İsteğe Bağlı):</strong> Yalnızca ilgili modülleri açtığınızda uyku, spor/saat monitörü ve bazal ısı takibi için.</li>
         <li><strong>Bildirimler ve Tam Zamanlı Alarmlar (İsteğe Bağlı):</strong> İlaç saati, PT antrenman günü, aşı/mama ve kira/garanti hatırlatmaları için.</li>
         <li><strong>Dosya / Fotoğraf Seçimi (İsteğe Bağlı):</strong> Veteriner belgeleri, ilaç/bitki fotoğrafları, sağlık günlüğü ekleri, dekont ve garanti belgeleri için (görsellerin EXIF/konum meta verileri cihazda temizlenir ve yalnızca uygulamanın özel alanına alınır).</li>
+        <li><strong>Mikrofon (İsteğe Bağlı, Android):</strong> Yalnızca Gece sesi için; siz başlat düğmesine basınca istenir. Ses cihazda incelenir, kısa şifreli kayıtlar yalnızca siz açarsanız saklanır.</li>
+        <li><strong>Kamera (İsteğe Bağlı, Android):</strong> İlaç kutusundaki kodu okumak (görüntü kaydedilmez) ve sizin eklediğiniz fotoğrafları çekmek için.</li>
+        <li><strong>Hareket Algılayıcısı (Android, izin gerektirmez):</strong> Yalnızca akıllı alarmı açtıysanız ve gece dinlemesi sürerken okunur; kaydedilmez.</li>
         <li><strong>Biyometrik Doğrulama (İsteğe Bağlı):</strong> Hassas modülleri cihazınızda kilitlemek için.</li>
       </ul>
 
