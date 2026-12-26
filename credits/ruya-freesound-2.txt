@@ -1,0 +1,272 @@
+More Freesound recordings behind Rüya, Lookip's on-device night-sound model
+Lookip'in cihazda çalışan gece sesi modeli Rüya'nın öğrendiği diğer Freesound kayıtları
+
+97 recordings by 78 people, chosen one by one on Freesound, in addition to the FSD50K list.
+Only recordings under CC0 1.0, CC BY 3.0 or CC BY 4.0 were used.
+
+How to read a line:   number   licence   what it is, and its title where the licence asks for it
+  Recording page   https://freesound.org/s/<number>/
+  CC0              https://creativecommons.org/publicdomain/zero/1.0/   (71 recordings)
+  BY3              https://creativecommons.org/licenses/by/3.0/         (8 recordings)
+  BY4              https://creativecommons.org/licenses/by/4.0/         (18 recordings)
+
+One more recording comes from Wikimedia Commons: "Tooth grinding" by tamanders (pdsounds.org), public domain,
+https://commons.wikimedia.org/wiki/File:Tooth_grinding.ogg
+
+Changes made: the recordings were converted to mono at 32 kHz, cut into 5-second pieces and mixed
+with noise and echo. The recordings themselves are not in the app.
+The people named here do not endorse Lookip.
+
+
+14GPanskaMuzatko_Matej
+  419783  CC0  snoring
+
+5ound5murf23
+  543645  CC0  snoring dog
+
+AderuMoro
+  237468  BY4  sneeze
+
+AdrianoAnjos
+  538868  CC0  snoring
+
+AgusIvan
+  724229  CC0  snoring
+
+ahklys27
+  652463  CC0  sneeze
+
+Alba_MTG
+  255129  BY3  snoring: Sam snoring
+
+ambienttrails
+  479238  BY4  snoring
+
+AmeAngelofSin
+  276615  CC0  sneeze
+
+AndreAngelo
+  246190  BY3  sneeze: sneezing 2.wav
+
+Apheo
+  414556  CC0  snoring
+
+bsmacbride
+  108519  CC0  snoring
+
+buzzatsea
+  562867  CC0  snoring dog
+
+CathHM
+  569909  CC0  snoring
+
+cognito perceptu
+  266317  CC0  sneeze
+
+D4XX
+  543954  CC0  sneeze
+
+deleted_user_4798915
+  275546  BY3  snoring: Snoring!.flac
+
+deleted_user_7146007
+  383785  CC0  sneeze
+  383787  CC0  sneeze
+
+drdock
+  691898  CC0  snoring
+
+EminYILDIRIM
+  537968  BY4  snoring
+
+erikschenkel
+  257920  BY3  sneeze: sneeze 2.wav
+
+eusouojorgefonseca
+  424300  CC0  snoring
+
+felix.blume
+  638868  CC0  snoring
+  707276  CC0  snoring
+  707279  CC0  snoring
+  707280  CC0  snoring
+
+Garuda1982
+  462180  CC0  snoring
+
+GentlemanWalrus
+  399660  CC0  sneeze
+
+Geoff-Bremner-Audio
+  640608  CC0  snoring dog
+
+het_HCKM_DS_huis
+  678601  CC0  snoring
+
+HogantheLogan
+  466792  CC0  snoring
+
+iampagan
+  174453  CC0  snoring
+
+InspectorJ
+  352177  BY4  sneeze
+  368804  BY4  sneeze
+
+itinerantmonk108
+  582741  CC0  snoring
+
+JasonElrod
+  85470   BY3  snoring: Snoring.aif
+
+jerry.berumen
+  772834  BY4  snoring
+
+jmayoff
+  254884  CC0  sneeze
+
+JPBILLINGSLEYJR
+  505250  CC0  sneeze
+  558710  CC0  snoring
+
+jppi_Stu
+  16755   BY4  snoring
+
+jshine7
+  458548  CC0  snoring
+
+JuandreSound
+  490902  CC0  snoring
+
+JuanFG
+  471944  BY4  snoring
+
+khenshom
+  500803  CC0  snoring
+  511103  CC0  sneeze
+
+kyles
+  451620  CC0  snoring
+  451621  CC0  snoring
+  451622  CC0  snoring
+  451623  CC0  snoring
+  451625  CC0  snoring
+
+Langtice
+  872260  CC0  teeth grinding
+
+ldezem
+  528249  CC0  snoring
+
+Legnalegna55
+  539215  CC0  snoring
+  544378  CC0  snoring
+
+Lublb
+  672548  CC0  snoring
+
+magic_fxmakeupforfilms
+  534385  BY3  snoring: Snoring.m4a
+
+Martin.Sadoux
+  422593  CC0  snoring
+
+mattyharm
+  432996  CC0  snoring
+  432997  CC0  snoring
+
+mookie182
+  52234   BY3  snoring: Snoring.wav
+
+Moulaythami
+  554030  BY4  snoring
+  620483  CC0  snoring
+
+MrAuralization
+  271446  BY4  snoring
+
+mudflea2
+  705722  CC0  snoring dog
+
+Nicolas4677
+  446581  CC0  snoring
+
+pencilgame1
+  103522  CC0  snoring
+
+Podcapocalipsis
+  577384  CC0  snoring
+
+poorenglishjuggler
+  182758  CC0  snoring
+
+prospekt42
+  712290  CC0  snoring
+
+rjkothari
+  476813  CC0  snoring
+
+robertslezak
+  427274  CC0  snoring
+
+rouak
+  620315  CC0  snoring
+
+samvanzoest
+  249749  BY3  snoring: Loud snoring 2
+
+sankalp
+  180334  BY4  snoring
+  180335  BY4  snoring
+  180339  BY4  snoring
+
+SavReese
+  595470  CC0  snoring
+  595480  CC0  snoring
+
+sherby168
+  540771  CC0  sneeze
+
+skymary
+  372222  CC0  snoring
+
+SoundCollectah
+  167641  CC0  sneeze
+
+steako
+  414823  BY4  snoring: snoring clip.aiff
+
+StephenKujo
+  495707  BY4  snoring
+
+swapnil_gt
+  370336  CC0  snoring
+
+szisziszilvi
+  488135  BY4  snoring
+
+ted
+  443292  CC0  snoring dog
+
+Tetoszka
+  621233  CC0  snoring
+
+tomwilkinson
+  412535  CC0  sneeze
+
+unfa
+  180048  CC0  sneeze
+
+vikuserro
+  341042  BY4  snoring
+
+Vital_Sounds
+  512980  CC0  snoring
+  512981  CC0  snoring
+  512982  CC0  snoring
+
+wesleywestmusic
+  680669  CC0  snoring
+
+YleArkisto
+  449626  BY4  snoring
