@@ -48,6 +48,7 @@ Enable **GitHub Pages** on `main` branch (`/(root)`) in repository settings to p
 | **Android (Google Play)** | [`privacy-policy/android/index.html`](./privacy-policy/android/index.html) | `https://etokoc.github.io/Lookip-App-README/privacy-policy/android/` |
 | **iOS (App Store)** | [`privacy-policy/ios/index.html`](./privacy-policy/ios/index.html) | `https://etokoc.github.io/Lookip-App-README/privacy-policy/ios/` |
 | **Module-Specific Disclosures** | [`privacy-policy/modules/index.html`](./privacy-policy/modules/index.html) | `https://etokoc.github.io/Lookip-App-README/privacy-policy/modules/` |
+| **Open Data Credits / Açık Veri Kaynakları** | [`credits/index.html`](./credits/index.html) | `https://etokoc.github.io/Lookip-App-README/credits/` |
 
 ### Scaling to Additional Languages / Yeni Dil Ekleme
 1. Copy `privacy-policy/en/index.html` to `privacy-policy/<lang-code>/index.html` (e.g., `de/`, `fr/`, `es/`, `ar/`) and translate the content.
